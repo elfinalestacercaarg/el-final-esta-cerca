@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Final Está Cerca • El Conocimiento Vive en Ti</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X46STZBD14"></script>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date()); gtag('config','G-X46STZBD14');
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1304845918290873'); fbq('track','PageView');
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  /* Tierra y Luz */
+  --bg:       #06090a;
+  --bg-2:     #0a100a;
+  --bg-card:  rgba(10,18,10,.92);
+  --verde:    #2d5c2d;
+  --verde-m:  #3d7a3d;
+  --verde-v:  #5a9e5a;
+  --verde-s:  #8aba7a; /* sage */
+  --dorado:   #c8952a;
+  --dorado-c: #e8b84b;
+  --dorado-p: #fdefc0;
+  --crema:    #f2ece0;
+  --crema-d:  rgba(242,236,224,.7);
+  --linea:    rgba(90,158,90,.18);
+  --linea-d:  rgba(200,149,42,.2);
+}
+
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--crema);
+  font-family:'Crimson Pro',serif;
+  font-size:18px; line-height:1.75;
+  overflow-x:hidden;
+  background-image:
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(45,92,45,.14) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 90%, rgba(200,149,42,.07) 0%, transparent 60%);
+}
+
+/* ── TIPOGRAFÍA ── */
+.t-grimorio{
+  font-family:'Cinzel Decorative',serif;
+  background:linear-gradient(135deg,var(--dorado-p) 0%,var(--dorado-c) 40%,var(--dorado) 70%,var(--dorado-c) 100%);
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+  filter:drop-shadow(0 2px 10px rgba(200,149,42,.35));
+}
+.t-verde{
+  font-family:'Cinzel Decorative',serif;
+  background:linear-gradient(135deg,#c8e8a0 0%,var(--verde-s) 50%,var(--verde-v) 100%);
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+}
+.t-sagrado{font-family:'IM Fell English',serif;font-style:italic;letter-spacing:.3px}
+.t-cinzel{font-family:'Cinzel',serif;letter-spacing:1px}
+
+/* ── UTILIDADES ── */
+.text-center{text-align:center}
+.mx-auto{margin-left:auto;margin-right:auto}
+.relative{position:relative}
+.flex{display:flex}.items-center{align-items:center}.justify-center{justify-content:center}
+.flex-col{flex-direction:column}
+.hidden{display:none!important}
+
+/* ── BARRA SUPERIOR ── */
+.barra-top{
+  position:fixed;top:28px;width:100%;z-index:100;
+  background:linear-gradient(90deg,rgba(10,18,10,.98),rgba(45,92,45,.3),rgba(10,18,10,.98));
+  border-bottom:1px solid var(--linea);
+  padding:7px 20px;
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  backdrop-filter:blur(8px);
+}
+.barra-top-txt{font-family:'Cinzel',serif;font-size:9px;letter-spacing:2px;color:var(--verde-s);text-transform:uppercase}
+.barra-top-precio{font-family:'Cinzel Decorative',serif;font-size:13px;color:var(--dorado-c)}
+.barra-top-link{
+  background:var(--dorado);color:#0a0800;font-family:'Cinzel',serif;
+  font-size:9px;font-weight:700;letter-spacing:1px;
+  padding:4px 12px;border-radius:20px;text-decoration:none;text-transform:uppercase;white-space:nowrap;
+}
+
+/* ── NAVBAR ── */
+.nav{
+  position:fixed;top:60px;width:100%;z-index:50;
+  background:rgba(6,9,10,.96);backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--linea);
+}
+.nav-inner{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo-ico{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--verde),var(--verde-m));display:flex;align-items:center;justify-content:center;font-size:16px;border:1px solid var(--linea)}
+.nav-brand{font-family:'Cinzel',serif;font-weight:700;font-size:15px;color:var(--crema)}
+.nav-brand span{color:var(--verde-s)}
+.nav-links{display:flex;gap:24px}
+.nav-links a{font-family:'Cinzel',serif;font-size:10px;letter-spacing:1.5px;color:rgba(242,236,224,.55);text-decoration:none;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--verde-s)}
+.nav-cta{
+  padding:8px 20px;
+  background:linear-gradient(135deg,var(--verde),var(--verde-m));
+  color:var(--crema);font-family:'Cinzel',serif;font-size:10px;font-weight:700;
+  letter-spacing:1.5px;border-radius:30px;text-decoration:none;
+  transition:all .2s;box-shadow:0 4px 16px rgba(45,92,45,.4);
+  text-transform:uppercase;
+}
+.nav-cta:hover{background:linear-gradient(135deg,var(--verde-m),var(--verde-v));transform:translateY(-1px)}
+@media(max-width:680px){.nav-links{display:none}}
+
+/* ── HERO ── */
+.hero{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:268px 20px 80px;
+  background:radial-gradient(ellipse 90% 70% at 50% 40%,rgba(45,92,45,.18) 0%,transparent 70%);
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(45,92,45,.35);border:1px solid rgba(90,158,90,.3);
+  border-radius:30px;padding:6px 20px;margin-bottom:28px;
+  font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;
+  color:var(--verde-s);text-transform:uppercase;
+  animation:fadeDown .8s ease both;
+}
+.hero-h1{font-family:'Cinzel Decorative',serif;font-size:clamp(28px,6vw,72px);font-weight:900;color:var(--crema);line-height:1.1;animation:fadeUp .9s ease .1s both;margin-bottom:10px}
+.hero-h2{font-size:clamp(20px,4vw,48px);margin-bottom:30px;animation:fadeUp .9s ease .2s both}
+.hero-cita{
+  font-family:'IM Fell English',serif;font-style:italic;
+  font-size:clamp(15px,2vw,19px);color:var(--crema-d);
+  max-width:600px;margin:0 auto 14px;line-height:1.8;
+  animation:fadeUp .9s ease .3s both;
+}
+.hero-cita-fuente{
+  font-family:'Cinzel',serif;font-size:10px;letter-spacing:2.5px;
+  color:var(--verde-s);text-transform:uppercase;margin-bottom:44px;
+  animation:fadeUp .9s ease .35s both;
+  opacity:.7;
+}
+
+/* ── PACKS HERO ── */
+.packs-wrap{width:100%;max-width:860px;margin:0 auto 40px;animation:fadeUp .9s ease .4s both}
+.packs-imgs{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.pack-img-link{
+  flex:1;min-width:260px;max-width:480px;border-radius:16px;overflow:hidden;
+  border:1px solid var(--linea-d);position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.5),0 0 40px rgba(45,92,45,.1);
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1),border-color .3s,box-shadow .3s;
+  display:block;text-decoration:none;
+}
+.pack-img-link:hover{transform:translateY(-6px) scale(1.02);border-color:var(--linea-d);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(200,149,42,.15)}
+.pack-img-link img{width:100%;height:100%;object-fit:cover;min-height:260px;max-height:400px;display:block}
+.pack-img-overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7) 0%,transparent 60%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px;opacity:0;transition:opacity .3s}
+.pack-img-link:hover .pack-img-overlay{opacity:1}
+.pack-overlay-txt{font-family:'Cinzel Decorative',serif;font-size:12px;letter-spacing:2px;color:var(--dorado-p)}
+
+.pack-badges{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px;margin-bottom:28px}
+.pack-badge{background:rgba(45,92,45,.25);border:1px solid rgba(90,158,90,.25);border-radius:20px;padding:6px 16px;font-family:'Cinzel',serif;font-size:10px;letter-spacing:1.5px;color:var(--verde-s);text-transform:uppercase}
+
+/* ── PRECIO ── */
+.precio-wrap{margin-bottom:32px;animation:fadeUp .9s ease .5s both}
+.precio-tachado{font-family:'Cinzel',serif;font-size:12px;color:rgba(242,236,224,.3);text-decoration:line-through;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px}
+.precio-num{font-family:'Cinzel Decorative',serif;font-size:clamp(52px,10vw,82px);font-weight:900;line-height:1}
+.precio-label{font-family:'Cinzel',serif;font-size:12px;letter-spacing:2px;color:rgba(242,236,224,.45);text-transform:uppercase;margin-top:8px}
+
+/* ── BOTONES ── */
+.btn-dorado{
+  display:inline-block;
+  background:linear-gradient(135deg,#f0c060 0%,#c8952a 50%,#e8b84b 100%);
+  color:#0f0800;font-family:'Cinzel',serif;font-weight:900;letter-spacing:2px;
+  text-transform:uppercase;border-radius:60px;text-decoration:none;
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+  box-shadow:0 8px 40px rgba(200,149,42,.5);padding:18px 48px;font-size:14px;
+  position:relative;overflow:hidden;
+}
+.btn-dorado::after{content:'';position:absolute;top:-2px;left:-100%;width:60%;height:calc(100%+4px);background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);transition:left .5s}
+.btn-dorado:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 20px 60px rgba(200,149,42,.65)}
+.btn-dorado:hover::after{left:150%}
+
+.btn-verde{
+  display:inline-block;
+  background:linear-gradient(135deg,var(--verde-m),var(--verde));
+  color:var(--crema);font-family:'Cinzel',serif;font-weight:700;letter-spacing:2px;
+  text-transform:uppercase;border-radius:60px;text-decoration:none;
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+  box-shadow:0 8px 30px rgba(45,92,45,.5);padding:16px 40px;font-size:13px;
+  border:none;cursor:pointer;
+}
+.btn-verde:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(45,92,45,.7)}
+
+.btn-seguro{font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:rgba(242,236,224,.3);text-transform:uppercase;margin-top:14px;display:block}
+
+/* ── STATS ── */
+.stats-box{
+  background:var(--bg-card);border:1px solid var(--linea-d);
+  border-radius:20px;padding:28px;width:100%;max-width:680px;
+  margin:36px auto 0;animation:fadeUp .9s ease .7s both;
+  backdrop-filter:blur(8px);
+}
+.stats-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,92,45,.2);border:1px solid var(--linea);border-radius:30px;padding:5px 16px;margin-bottom:20px;font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase}
+.stats-grid{display:flex;gap:36px;justify-content:center;flex-wrap:wrap}
+.stat-num{font-family:'Cinzel Decorative',serif;font-size:clamp(26px,4vw,38px);font-weight:900}
+.stat-lbl{font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:rgba(242,236,224,.4);text-transform:uppercase;margin-top:4px}
+.stat-div{width:1px;background:var(--linea);align-self:stretch}
+
+/* ── SECCIONES ── */
+.sec{padding:80px 20px;border-top:1px solid var(--linea)}
+.sec-inner{max-width:1100px;margin:0 auto}
+.sec-label{font-family:'Cinzel',serif;font-size:10px;letter-spacing:5px;color:var(--verde-v);text-transform:uppercase;text-align:center}
+.sec-titulo{font-family:'Cinzel Decorative',serif;font-size:clamp(20px,3.5vw,38px);text-align:center;line-height:1.2}
+.sec-desc{font-family:'IM Fell English',serif;font-style:italic;font-size:clamp(14px,2vw,18px);color:var(--crema-d);text-align:center;max-width:580px;margin:0 auto;line-height:1.85}
+
+/* ── JESÚS QUOTE BAND ── */
+.jesus-band{
+  padding:60px 20px;
+  background:linear-gradient(135deg,rgba(10,18,10,.98),rgba(45,92,45,.12),rgba(10,18,10,.98));
+  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);
+  text-align:center;
+}
+.jesus-ornament{font-size:28px;opacity:.4;margin-bottom:20px;display:block}
+.jesus-quote{
+  font-family:'IM Fell English',serif;font-style:italic;
+  font-size:clamp(18px,3vw,28px);color:var(--crema);
+  max-width:760px;margin:0 auto 16px;line-height:1.7;
+  text-shadow:0 0 40px rgba(200,149,42,.15);
+}
+.jesus-source{font-family:'Cinzel',serif;font-size:11px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase;opacity:.8}
+
+/* ── LIBROS ── */
+.libros-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.libro-card{
+  background:var(--bg-card);border:1px solid var(--linea);
+  border-radius:16px;padding:24px;text-align:center;
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1),border-color .3s,box-shadow .3s;
+  position:relative;overflow:hidden;
+}
+.libro-card:hover{transform:translateY(-8px);border-color:var(--linea-d);box-shadow:0 24px 48px rgba(0,0,0,.4)}
+.libro-card.featured{border-color:rgba(200,149,42,.3);box-shadow:0 0 40px rgba(200,149,42,.08)}
+.libro-card img{width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:14px}
+.libro-titulo{font-family:'Cinzel',serif;font-size:11px;letter-spacing:1.5px;color:var(--dorado-c);text-transform:uppercase;line-height:1.5;margin-bottom:6px}
+.libro-sub{font-family:'IM Fell English',serif;font-style:italic;font-size:13px;color:rgba(242,236,224,.45);margin-bottom:12px}
+.libro-badge{background:rgba(45,92,45,.25);border:1px solid var(--linea);color:var(--verde-s);font-family:'Cinzel',serif;font-size:9px;letter-spacing:2px;padding:3px 12px;border-radius:20px;text-transform:uppercase;display:inline-block}
+
+/* ── TABLA VALOR ── */
+.tabla{background:var(--bg-card);border:1px solid var(--linea-d);border-radius:16px;padding:28px;margin-top:28px}
+.tabla-row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.04);font-family:'IM Fell English',serif;font-style:italic;font-size:15px;color:var(--crema-d)}
+.tabla-row:last-of-type{border-bottom:none}
+.tabla-tachado{font-family:'Cinzel',serif;font-size:12px;color:rgba(242,236,224,.28);text-decoration:line-through}
+.tabla-gratis{font-family:'Cinzel',serif;font-size:12px;color:var(--verde-s);letter-spacing:1px}
+.tabla-total-row{display:flex;justify-content:space-between;align-items:center;padding-top:18px;border-top:1px solid var(--linea-d);margin-top:6px}
+.tabla-total-label{font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;color:var(--dorado-c);text-transform:uppercase}
+.tabla-hoy-precio{font-family:'Cinzel Decorative',serif;font-size:34px}
+.tabla-ahorro{font-family:'Cinzel',serif;font-size:12px;color:#7adb7a;letter-spacing:1px;margin-top:4px}
+
+/* ══ DONES DEL ALMA ══ */
+.dones-sec{
+  background:linear-gradient(180deg,var(--bg),rgba(45,92,45,.06),var(--bg));
+}
+.dones-hero{
+  background:var(--bg-card);border:1px solid var(--linea);
+  border-radius:20px;padding:40px;max-width:720px;margin:0 auto;
+  text-align:center;
+}
+.dones-pasos{display:flex;flex-direction:column;gap:0;margin-bottom:32px;text-align:left}
+.dones-paso{display:flex;gap:20px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--linea)}
+.dones-paso:last-child{border-bottom:none}
+.paso-num{font-family:'Cinzel Decorative',serif;font-size:22px;color:var(--verde-s);flex-shrink:0;width:32px}
+.paso-txt{flex:1}
+.paso-titulo{font-family:'Cinzel',serif;font-size:12px;letter-spacing:1px;color:var(--dorado-c);text-transform:uppercase;margin-bottom:4px}
+.paso-desc{font-family:'IM Fell English',serif;font-style:italic;font-size:14px;color:var(--crema-d);line-height:1.6}
+
+.dones-form{display:flex;flex-direction:column;gap:16px}
+.dones-input-wrap{display:flex;flex-direction:column;gap:6px;text-align:left}
+.dones-label{font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:var(--verde-s);text-transform:uppercase}
+.dones-input{
+  background:rgba(255,255,255,.04);border:1px solid var(--linea);
+  border-radius:10px;padding:13px 16px;color:var(--crema);
+  font-family:'IM Fell English',serif;font-style:italic;font-size:16px;
+  outline:none;transition:border-color .2s;width:100%;
+}
+.dones-input:focus{border-color:rgba(90,158,90,.5)}
+
+.dones-resultado{
+  display:none;
+  animation:fadeUp .6s ease;
+  background:linear-gradient(135deg,rgba(10,18,10,.98),rgba(45,92,45,.08));
+  border:1px solid var(--linea-d);border-radius:16px;padding:32px;
+  margin-top:28px;text-align:center;
+}
+.don-item{
+  display:flex;align-items:flex-start;gap:16px;
+  background:rgba(45,92,45,.12);border:1px solid var(--linea);
+  border-radius:12px;padding:18px 20px;margin-bottom:14px;text-align:left;
+}
+.don-emoji{font-size:28px;flex-shrink:0;margin-top:2px}
+.don-nombre{font-family:'Cinzel',serif;font-size:13px;color:var(--dorado-c);letter-spacing:.5px;margin-bottom:4px}
+.don-desc{font-family:'IM Fell English',serif;font-style:italic;font-size:14px;color:var(--crema-d);line-height:1.6}
+
+/* ══ NAHUAL ══ */
+.nahual-sec{background:linear-gradient(180deg,var(--bg),rgba(45,92,45,.05),var(--bg))}
+.nahual-calc{
+  background:var(--bg-card);border:1px solid var(--linea);
+  border-radius:20px;padding:36px;max-width:680px;margin:0 auto;text-align:center;
+}
+.nahual-resultado{
+  display:none;animation:fadeUp .6s ease;
+  margin-top:28px;
+}
+.nahual-animal{font-size:72px;margin-bottom:16px;display:block}
+.nahual-nombre{font-family:'Cinzel Decorative',serif;font-size:clamp(22px,4vw,32px);margin-bottom:8px}
+.nahual-tono{font-family:'Cinzel',serif;font-size:11px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase;margin-bottom:20px}
+.nahual-cuerpo{font-family:'IM Fell English',serif;font-style:italic;font-size:16px;color:var(--crema-d);line-height:1.8;margin-bottom:20px;max-width:520px;margin-left:auto;margin-right:auto}
+.nahual-dones{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:24px}
+.nahual-don-tag{background:rgba(45,92,45,.2);border:1px solid var(--linea);border-radius:20px;padding:6px 14px;font-family:'Cinzel',serif;font-size:10px;letter-spacing:1.5px;color:var(--verde-s);text-transform:uppercase}
+
+/* ══ TIEMPO SAGRADO ══ */
+.tiempo-sec{
+  background:linear-gradient(180deg,var(--bg),rgba(200,149,42,.04),var(--bg));
+}
+.tiempo-box{
+  background:var(--bg-card);border:1px solid var(--linea-d);
+  border-radius:20px;padding:40px;max-width:680px;margin:0 auto;text-align:center;
+}
+.kin-num{font-family:'Cinzel Decorative',serif;font-size:clamp(60px,12vw,100px);font-weight:900;line-height:1}
+.kin-label{font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:rgba(242,236,224,.35);text-transform:uppercase;margin-bottom:24px}
+.kin-signo{font-size:56px;margin-bottom:16px;display:block}
+.kin-nombre{font-family:'Cinzel',serif;font-size:clamp(18px,3vw,26px);letter-spacing:2px;color:var(--dorado-c);text-transform:uppercase;margin-bottom:6px}
+.kin-tono{font-family:'Cinzel',serif;font-size:11px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase;margin-bottom:20px}
+.kin-mensaje{font-family:'IM Fell English',serif;font-style:italic;font-size:clamp(15px,2vw,18px);color:var(--crema-d);line-height:1.8;max-width:500px;margin:0 auto}
+.kin-fecha{font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:rgba(242,236,224,.3);text-transform:uppercase;margin-top:20px}
+
+/* ══ CARRUSEL ══ */
+.carousel-wrap{position:relative;max-width:820px;margin:0 auto}
+.carousel-stage{overflow:hidden;border:1px solid var(--linea-d);border-radius:10px;background:#050808}
+.carousel-track{display:flex;transition:transform .55s cubic-bezier(.77,0,.18,1)}
+.carousel-slide{min-width:100%;position:relative}
+.carousel-slide img{width:100%;height:520px;object-fit:contain;background:#050808;display:block}
+.carousel-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(5,8,8,.95),transparent);padding:28px 20px 16px;font-family:'Cinzel',serif;font-size:12px;color:var(--dorado-p);letter-spacing:1.5px;text-align:center}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(6,9,10,.9);border:1px solid var(--linea-d);color:var(--dorado);font-size:18px;width:46px;height:46px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:10;transition:all .2s}
+.carousel-btn:hover{background:rgba(200,149,42,.1)}
+.carousel-btn-prev{left:-22px}
+.carousel-btn-next{right:-22px}
+.carousel-dots{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.carousel-dot{width:7px;height:7px;border-radius:50%;background:rgba(200,149,42,.25);cursor:pointer;transition:all .2s;border:none}
+.carousel-dot.active{background:var(--dorado);transform:scale(1.4)}
+
+/* ══ SLOT CRISTALES ══ */
+.slot-machine{background:linear-gradient(160deg,rgba(10,18,10,.98),rgba(45,92,45,.08));border:1px solid var(--linea-d);border-radius:20px;padding:30px;max-width:480px;margin:0 auto}
+.slot-reels{display:flex;gap:10px;justify-content:center;margin-bottom:24px}
+.slot-reel{width:100px;height:100px;border:1px solid rgba(90,158,90,.3);border-radius:12px;background:rgba(6,9,10,.9);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.slot-inner{transition:transform .6s cubic-bezier(.25,.46,.45,.94);display:flex;flex-direction:column;align-items:center}
+.slot-item{width:100px;height:100px;display:flex;align-items:center;justify-content:center;font-size:46px;flex-shrink:0;line-height:1}
+.slot-res{display:none;animation:fadeUp .5s ease;background:rgba(10,18,10,.9);border:1px solid var(--linea);border-radius:12px;padding:24px;margin-top:20px;text-align:center}
+.slot-res.visible{display:block}
+@media(max-width:480px){.slot-reel,.slot-item{width:80px;height:80px}.slot-item{font-size:36px}}
+
+/* ══ TESTIMONIOS ══ */
+.comments-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.comment-card{background:var(--bg-card);border:1px solid var(--linea);border-radius:12px;padding:22px;transition:border-color .25s,transform .25s}
+.comment-card:hover{border-color:var(--linea-d);transform:translateY(-4px)}
+.comment-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.comment-avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;font-weight:bold;font-family:'Cinzel',serif;color:#fff}
+.comment-user{font-family:'Cinzel',serif;font-size:12px;color:var(--dorado-c);letter-spacing:.5px}
+.comment-sub{font-size:12px;color:rgba(242,236,224,.3)}
+.comment-likes{margin-left:auto;color:#90c890;font-size:13px}
+.comment-txt{font-family:'IM Fell English',serif;font-style:italic;font-size:15px;color:rgba(242,236,224,.82);line-height:1.75}
+
+/* ══ BONUS ══ */
+.bonus-card{
+  background:linear-gradient(135deg,rgba(10,18,10,.98),rgba(45,92,45,.06));
+  border:1px solid var(--linea);border-radius:14px;padding:28px;
+  display:flex;gap:22px;align-items:flex-start;
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1),border-color .3s;
+  position:relative;overflow:hidden;
+}
+.bonus-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:linear-gradient(180deg,var(--verde),var(--verde-v))}
+.bonus-card:hover{transform:translateX(6px);border-color:var(--linea-d)}
+.bonus-card.gold{border-color:rgba(200,149,42,.25)}
+.bonus-card.gold::before{background:linear-gradient(180deg,var(--dorado),var(--dorado-c))}
+.bonus-icon{font-size:44px;flex-shrink:0}
+.bonus-nombre{font-family:'Cinzel',serif;font-size:15px;color:var(--dorado-c);margin-bottom:7px;letter-spacing:.5px}
+.bonus-desc{font-family:'IM Fell English',serif;font-style:italic;font-size:15px;color:var(--crema-d);line-height:1.7;margin-bottom:14px}
+.bonus-tag{background:rgba(45,92,45,.3);border:1px solid var(--linea);color:var(--verde-s);font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;padding:3px 14px;border-radius:20px;text-transform:uppercase;display:inline-block}
+.bonus-tag-gold{background:rgba(200,149,42,.15);border:1px solid var(--dorado);color:var(--dorado-c);font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;padding:3px 14px;border-radius:20px;text-transform:uppercase;display:inline-block}
+.bonus-regalo-tag{background:rgba(200,149,42,.1);border:1px solid rgba(200,149,42,.3);color:var(--dorado-c);font-family:'Cinzel',serif;font-size:9px;letter-spacing:2px;padding:3px 10px;border-radius:20px;text-transform:uppercase;display:inline-block;margin-bottom:9px}
+
+/* ══ CTA FINAL ══ */
+.cta-final{
+  padding:100px 20px;text-align:center;
+  background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(45,92,45,.14) 0%,transparent 70%);
+}
+
+/* ══ FOOTER ══ */
+footer{border-top:1px solid var(--linea);padding:40px 20px;text-align:center;font-family:'Cinzel',serif;font-size:11px;color:rgba(242,236,224,.3);letter-spacing:1.5px}
+footer a{color:inherit;text-decoration:none;transition:color .2s}
+footer a:hover{color:rgba(242,236,224,.6)}
+
+/* ══ FLOTANTE ══ */
+.flotante{position:fixed;bottom:24px;right:24px;z-index:90;opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s;pointer-events:none}
+.flotante.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.btn-flotante{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--dorado-c),var(--dorado));color:#0f0800;font-family:'Cinzel',serif;font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase;padding:13px 22px;border-radius:40px;text-decoration:none;box-shadow:0 8px 30px rgba(200,149,42,.5);animation:pulso-verde 3s ease-in-out infinite;transition:transform .2s,box-shadow .2s}
+.btn-flotante:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(200,149,42,.7)}
+
+/* ══ REVEAL ══ */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.25,.46,.45,.94),transform .7s cubic-bezier(.25,.46,.45,.94)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ══ CAPÍTULOS ══ */
+.caps-tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
+.cap-tab{background:var(--bg-card);border:1px solid var(--linea);border-radius:10px;padding:11px 20px;cursor:pointer;font-family:'Cinzel',serif;font-size:10px;letter-spacing:1.5px;color:var(--dorado-c);text-transform:uppercase;transition:all .25s;flex:1;min-width:150px;max-width:220px}
+.cap-tab:hover,.cap-tab.activo{background:rgba(45,92,45,.2);border-color:var(--verde-m)}
+.caps-lista{background:rgba(8,14,8,.9);border:1px solid var(--linea);border-radius:12px;overflow:hidden}
+.cap-item{display:flex;align-items:center;gap:14px;padding:13px 20px;border-bottom:1px solid rgba(45,92,45,.07);transition:background .2s;text-decoration:none;color:rgba(242,236,224,.7)}
+.cap-item:hover{background:rgba(45,92,45,.1);color:var(--crema)}
+.cap-item:last-child{border-bottom:none}
+.cap-num{font-family:'Cinzel',serif;font-size:10px;color:var(--verde-v);min-width:36px;letter-spacing:1px}
+.cap-txt{font-family:'IM Fell English',serif;font-style:italic;font-size:15px;line-height:1.4}
+.cap-arrow{margin-left:auto;color:var(--verde-v);font-size:13px;opacity:.6}
+
+/* ══ INSTAGRAM BTN ══ */
+.btn-insta{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff;font-family:'Cinzel',serif;font-weight:700;letter-spacing:2px;text-transform:uppercase;border-radius:60px;text-decoration:none;transition:transform .25s,box-shadow .25s;box-shadow:0 8px 40px rgba(253,29,29,.35);padding:17px 38px;font-size:13px}
+.btn-insta:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 20px 60px rgba(253,29,29,.55)}
+
+/* ══ ANIMACIONES ══ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulso{0%,100%{opacity:1}50%{opacity:.6}}
+@keyframes pulso-verde{0%,100%{box-shadow:0 8px 30px rgba(200,149,42,.5),0 0 0 0 rgba(200,149,42,.35)}50%{box-shadow:0 8px 30px rgba(200,149,42,.5),0 0 0 10px rgba(200,149,42,.0)}}
+@keyframes brillo{from{background-position:-200% 0}to{background-position:200% 0}}
+@keyframes glow-d{0%,100%{box-shadow:0 8px 40px rgba(200,149,42,.5)}50%{box-shadow:0 8px 60px rgba(200,149,42,.85),0 0 100px rgba(200,149,42,.2)}}
+
+.btn-dorado{animation:glow-d 4s ease-in-out 2s infinite}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:600px){
+  .bonus-card{flex-direction:column;gap:14px}
+  .btn-dorado{padding:16px 28px!important;font-size:13px!important}
+  .carousel-btn-prev{left:4px}.carousel-btn-next{right:4px}
+  .carousel-slide img{height:320px}
+  .stats-grid{gap:18px}
+  .pack-img-link{max-width:100%}
+}
+
+/* ══ ORÁCULO ══ */
+.oraculo-box{background:linear-gradient(160deg,rgba(8,14,8,.99),rgba(45,92,45,.12));border:1px solid var(--linea-d);border-radius:20px;padding:38px;max-width:720px;margin:0 auto;text-align:center}
+.oraculo-simbolo{font-size:60px;margin-bottom:14px;display:block;animation:float-r 4s ease-in-out infinite}
+@keyframes float-r{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.oraculo-input{width:100%;max-width:540px;margin:0 auto 18px;display:block;background:rgba(255,255,255,.04);border:1px solid var(--linea);border-radius:10px;padding:13px 18px;color:var(--crema);font-family:'IM Fell English',serif;font-style:italic;font-size:16px;outline:none;transition:border-color .2s;resize:none;min-height:76px}
+.oraculo-input:focus{border-color:rgba(90,158,90,.5)}.oraculo-input::placeholder{color:rgba(242,236,224,.3)}
+.oraculo-respuesta{display:none;animation:fadeUp .6s ease;background:rgba(10,18,10,.95);border:1px solid var(--linea);border-radius:14px;padding:26px;margin-top:22px;text-align:left}
+.oraculo-contexto{font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase;margin-bottom:14px;text-align:center}
+.oraculo-texto{font-family:'IM Fell English',serif;font-style:italic;font-size:clamp(15px,2vw,17px);color:var(--crema);line-height:1.9;white-space:pre-wrap}
+.oraculo-loading{display:none;text-align:center;padding:28px}
+.oraculo-dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--verde-s);margin:0 3px;animation:pdot 1.4s ease-in-out infinite}
+.oraculo-dots span:nth-child(2){animation-delay:.2s}.oraculo-dots span:nth-child(3){animation-delay:.4s}
+@keyframes pdot{0%,80%,100%{transform:scale(0);opacity:.3}40%{transform:scale(1);opacity:1}}
+/* ══ TEST CRISTAL ══ */
+.test-box{background:var(--bg-card);border:1px solid var(--linea);border-radius:20px;padding:34px;max-width:680px;margin:0 auto}
+.test-barra-w{height:4px;background:rgba(90,158,90,.15);border-radius:4px;margin-bottom:24px}
+.test-barra{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--verde),var(--verde-v));transition:width .5s ease}
+.test-pregunta{display:none}.test-pregunta.activa{display:block;animation:fadeUp .4s ease}
+.test-preg-t{font-family:'Cinzel',serif;font-size:14px;color:var(--dorado-c);line-height:1.6;margin-bottom:16px;letter-spacing:.5px}
+.test-opts{display:flex;flex-direction:column;gap:9px}
+.test-op{background:rgba(255,255,255,.03);border:1px solid var(--linea);border-radius:8px;padding:12px 17px;cursor:pointer;font-family:'IM Fell English',serif;font-style:italic;font-size:16px;color:rgba(242,236,224,.82);transition:all .2s;text-align:left;display:flex;align-items:center;gap:12px;width:100%}
+.test-op::before{content:'';width:14px;height:14px;min-width:14px;border:2px solid rgba(90,158,90,.3);border-radius:50%;transition:all .2s;flex-shrink:0}
+.test-op:hover,.test-op.sel{background:rgba(45,92,45,.15);border-color:var(--verde-m);color:var(--crema)}
+.test-op.sel::before{background:var(--verde-m);border-color:var(--verde-m)}
+.test-next-btn{background:linear-gradient(135deg,var(--verde-m),var(--verde));color:var(--crema);border:none;font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:11px 26px;border-radius:30px;cursor:pointer;transition:all .2s;margin-top:14px}
+.test-next-btn:hover{background:var(--verde-v)}
+.test-res-box{background:linear-gradient(135deg,rgba(10,18,10,.98),rgba(45,92,45,.08));border:1px solid var(--linea-d);border-radius:16px;padding:30px;text-align:center}
+/* ══ CLUB ETERNO ══ */
+.club-box{background:linear-gradient(135deg,rgba(200,149,42,.07),rgba(10,18,10,.98));border:2px solid rgba(200,149,42,.35);border-radius:18px;padding:34px;position:relative;overflow:hidden;max-width:720px;margin:0 auto}
+.club-ribbon{position:absolute;top:16px;right:-30px;background:var(--verde);color:#fff;font-family:'Cinzel',serif;font-size:9px;letter-spacing:2px;padding:6px 40px;transform:rotate(45deg);text-transform:uppercase}
+.club-feats{display:flex;flex-direction:column;gap:11px;margin:18px 0}
+.club-feat{display:flex;align-items:center;gap:12px;font-family:'IM Fell English',serif;font-style:italic;font-size:16px;color:rgba(242,236,224,.85)}
+.club-feat-ico{color:var(--dorado)}
+/* ══ WSP / VIP FORMS ══ */
+.wsp-form-box{background:linear-gradient(160deg,rgba(8,14,8,.99),rgba(45,92,45,.07));border:1px solid var(--linea);border-radius:20px;padding:34px;max-width:720px;margin:0 auto}
+.wsp-bloque{margin-bottom:20px}
+.wsp-label{display:block;font-family:'Cinzel',serif;font-size:11px;letter-spacing:1.5px;color:var(--dorado-c);text-transform:uppercase;margin-bottom:8px;line-height:1.6}
+.wsp-input{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--linea);border-radius:8px;padding:12px 16px;color:var(--crema);font-family:'IM Fell English',serif;font-style:italic;font-size:15px;resize:vertical;min-height:78px;outline:none;transition:border-color .2s}
+.wsp-input:focus{border-color:rgba(90,158,90,.4)}.wsp-input::placeholder{color:rgba(242,236,224,.3)}
+.wsp-opciones{display:flex;flex-wrap:wrap;gap:8px}
+.wsp-opcion{background:rgba(255,255,255,.04);border:1px solid var(--linea);border-radius:20px;padding:8px 17px;color:rgba(242,236,224,.65);font-family:'Cinzel',serif;font-size:10px;letter-spacing:1px;cursor:pointer;transition:all .2s}
+.wsp-opcion:hover,.wsp-opcion.wsel{background:rgba(45,92,45,.2);border-color:var(--verde-m);color:var(--verde-s)}
+.wsp-resultado{display:none;margin-top:20px}
+.wsp-txt-box{background:rgba(200,149,42,.06);border:1px solid var(--linea-d);border-radius:12px;padding:17px;margin-bottom:12px}
+.wsp-pre{font-family:'IM Fell English',serif;font-style:italic;font-size:13px;color:rgba(242,236,224,.85);line-height:1.8;white-space:pre-wrap;word-break:break-word}
+.btn-wsp{display:block;padding:15px 22px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;font-family:'Cinzel',serif;font-size:13px;font-weight:900;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-radius:50px;box-shadow:0 8px 30px rgba(37,211,102,.3);margin-bottom:10px;text-align:center;transition:transform .2s,box-shadow .2s}
+.btn-wsp:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(37,211,102,.5)}
+</style>
+</head>
+<body>
+
+<!-- ══ BANNER WSP ══ -->
+<div style="position:fixed;top:0;width:100%;z-index:120;background:linear-gradient(90deg,#071a07,rgba(35,80,35,.95),#071a07);border-bottom:1px solid rgba(90,158,90,.28);padding:5px 14px;display:flex;align-items:center;justify-content:center;gap:10px;backdrop-filter:blur(10px)">
+  <span style="font-size:14px">💬</span>
+  <span style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:1.5px;color:var(--verde-s);text-transform:uppercase;white-space:nowrap">Grupo de WhatsApp — completá el cuestionario abajo</span>
+  <a href="#wsp-form" style="background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;font-family:'Cinzel',serif;font-size:9px;font-weight:900;letter-spacing:1px;padding:4px 13px;border-radius:20px;text-decoration:none;white-space:nowrap">UNIRME ↓</a>
+</div>
+
+<!-- ══ BARRA TOP ══ -->
+<div class="barra-top">
+  <span class="barra-top-txt">🌿 Pack x3</span>
+  <span class="barra-top-precio">$6.99 USD</span>
+  <a href="https://go.hotmart.com/R105843941L" target="_blank" class="barra-top-link">ACCEDER →</a>
+</div>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-ico">🌿</div>
+      <span class="nav-brand">EL FINAL <span>ESTÁ CERCA</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#libros">Libros</a>
+      <a href="#dones">Tus Dones</a>
+      <a href="#oraculo">Oráculo</a><a href="#nahual">Nahual</a>
+      <a href="#tiempo">Tiempo Sagrado</a>
+      <a href="#cristales">Cristales</a><a href="#wsp-form">WhatsApp</a>
+    </div>
+    <a href="https://go.hotmart.com/R105843941L" target="_blank" class="nav-cta">Pack x3 · $6.99</a>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<header class="hero" id="inicio">
+  <div class="hero-badge">🌿 El conocimiento siempre vivió en vos</div>
+  <h1 class="hero-h1">El Conocimiento</h1>
+  <h2 class="hero-h2 t-verde">Vive en Ti</h2>
+  <p class="hero-cita">"El Reino de Dios no vendrá con señales visibles... porque el Reino de Dios está dentro de vosotros."</p>
+  <p class="hero-cita-fuente">✦ Lucas 17:21 ✦</p>
+
+  <!-- PACKS -->
+  <div class="packs-wrap">
+    <div style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:var(--dorado-c);text-transform:uppercase;margin-bottom:18px;opacity:.75">✦ El Pack Completo ✦</div>
+    <div class="packs-imgs">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="pack-img-link">
+        <img src="https://i.imgur.com/I427eQ9.jpeg" alt="Pack X3 — Los 3 Libros">
+        <div class="pack-img-overlay"><span class="pack-overlay-txt">✦ Quiero este Pack ✦</span></div>
+      </a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="pack-img-link" style="flex:.55;min-width:200px;max-width:300px">
+        <img src="https://i.imgur.com/ORb5Lk3.jpeg" alt="Pack X3 — Vista">
+        <div class="pack-img-overlay"><span class="pack-overlay-txt">✦ Acceder ✦</span></div>
+      </a>
+    </div>
+    <div class="pack-badges">
+      <span class="pack-badge">📖 3 Libros Digitales</span>
+      <span class="pack-badge">⚡ Acceso Inmediato</span>
+      <span class="pack-badge">🔒 Compra Segura</span>
+    </div>
+    <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:15px;padding:20px 52px">✦ &nbsp; Pack X3 — $6.99 USD &nbsp; ✦</a>
+  </div>
+
+  <div class="precio-wrap">
+    <div class="precio-tachado">Por separado: $29.98 USD</div>
+    <div class="precio-num t-grimorio">$6.99 USD</div>
+    <div class="precio-label">Los 3 libros · Ahorrás $22.99 USD</div>
+  </div>
+
+  <div class="stats-box">
+    <div class="stats-badge">🌿 Comunidad real y creciendo</div>
+    <div class="stats-grid">
+      <div style="text-align:center"><div class="stat-num t-grimorio">130+</div><div class="stat-lbl">Ventas</div></div>
+      <div class="stat-div"></div>
+      <div style="text-align:center"><div class="stat-num t-grimorio">25K</div><div class="stat-lbl">Seguidores</div></div>
+      <div class="stat-div"></div>
+      <div style="text-align:center"><div class="stat-num t-grimorio">3</div><div class="stat-lbl">Libros incluidos</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ══ BANDA JESÚS 1 ══ -->
+<div class="jesus-band">
+  <span class="jesus-ornament">✦ ✦ ✦</span>
+  <blockquote class="jesus-quote">"El que cree en mí, las obras que yo hago él también las hará, y aún mayores hará."</blockquote>
+  <p class="jesus-source">— Juan 14:12</p>
+</div>
+
+<!-- ══ LIBROS ══ -->
+<section class="sec" id="libros">
+  <div class="sec-inner" style="max-width:960px">
+    <p class="sec-label reveal" style="margin-bottom:12px">Tu biblioteca sagrada</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:14px;font-size:clamp(22px,4vw,38px)">Los Tres Libros</h2>
+    <p class="sec-desc reveal" style="margin-bottom:40px">Sabiduría espiritual, protección energética y conexión con la Fuente. Todo lo que necesitás ya está en vos — estos libros te lo recuerdan.</p>
+
+    <div class="libros-grid">
+      <div class="libro-card reveal">
+        <img src="https://i.imgur.com/iyl6LSD.jpeg" alt="El Aliento del Pleroma">
+        <div class="libro-titulo">El Aliento del Pleroma</div>
+        <div class="libro-sub">Respiraciones sagradas · Oración Hesicasta</div>
+        <span class="libro-badge">🎁 Bonus regalo</span>
+      </div>
+      <div class="libro-card featured reveal">
+        <img src="https://i.imgur.com/5fhuvRn.jpeg" alt="La Gran Cosecha">
+        <div class="libro-titulo">Cómo Protegerte de la Gran Cosecha</div>
+        <div class="libro-sub">400 páginas · Guía completa</div>
+        <span class="libro-badge" style="background:rgba(200,149,42,.15);border-color:rgba(200,149,42,.3);color:var(--dorado-c)">Principal</span>
+      </div>
+      <div class="libro-card reveal">
+        <img src="https://i.imgur.com/mIwZAQE.jpeg" alt="Guía de Cristales">
+        <div class="libro-titulo">Guía Avanzada de Cristales</div>
+        <div class="libro-sub">Turmalina · Amatista · Labradorita</div>
+        <span class="libro-badge">Incluido</span>
+      </div>
+    </div>
+
+    <!-- TABLA VALOR -->
+    <div class="tabla reveal" style="max-width:600px;margin-left:auto;margin-right:auto">
+      <div class="tabla-row"><span>📖 Cómo Protegerte de la Gran Cosecha</span><span class="tabla-tachado">$14.99</span></div>
+      <div class="tabla-row"><span>💎 Guía Avanzada de Cristales</span><span class="tabla-tachado">$14.99</span></div>
+      <div class="tabla-row"><span>🌬️ El Aliento del Pleroma (bonus)</span><span class="tabla-gratis">GRATIS</span></div>
+      <div class="tabla-total-row">
+        <span class="tabla-total-label">✦ Hoy</span>
+        <span class="tabla-hoy-precio t-grimorio">$6.99 USD</span>
+      </div>
+      <p class="tabla-ahorro">🟢 Ahorrás $22.99 USD</p>
+    </div>
+
+    <div class="text-center reveal" style="margin-top:32px">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="animation:none">✦ &nbsp; Acceder al Pack X3 — $6.99 USD &nbsp; ✦</a>
+      <span class="btn-seguro">🔒 Acceso inmediato · PDF descargable · Compra segura</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CAPÍTULOS ══ -->
+<section class="sec" style="background:linear-gradient(180deg,var(--bg),rgba(45,92,45,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:800px">
+    <p class="sec-label reveal" style="margin-bottom:12px">Explorá el contenido</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:14px;font-size:clamp(20px,3.5vw,34px)">Capítulos de Cada Libro</h2>
+    <p class="sec-desc reveal" style="margin-bottom:32px">Hacé clic en un libro para explorar sus capítulos.</p>
+    <div class="caps-tabs reveal">
+      <button onclick="mostrarCaps('cosecha')" id="btn-cosecha" class="cap-tab activo">🔥 La Gran Cosecha</button>
+      <button onclick="mostrarCaps('cristales')" id="btn-cristales" class="cap-tab">💎 Cristales</button>
+      <button onclick="mostrarCaps('pleroma')" id="btn-pleroma" class="cap-tab">🌬️ El Pleroma</button>
+    </div>
+    <div id="caps-cosecha" class="caps-lista reveal">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Intro</span><span class="cap-txt">Por qué este libro existe ahora · La Gran Cosecha 2027</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 1</span><span class="cap-txt">La Verdadera Naturaleza de Este Mundo · El Demiurgo y la Matrix</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 2</span><span class="cap-txt">Las Civilizaciones que Nos Borraron · Atlántis, Lemuria, Tartaria</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 3</span><span class="cap-txt">El Ciclo de 26.000 Años y el Gran Flash Solar</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 4</span><span class="cap-txt">La Transición a 5D y la Gran Cosecha</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 5</span><span class="cap-txt">Señales del Fin del Ciclo · Neuralink, CBDC, Bluebeam</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 6</span><span class="cap-txt">Los Superhumanos que Recordaron · Jesús, Rasputín, Swann</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 7</span><span class="cap-txt">Simbología Oculta y Poder Real</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 8</span><span class="cap-txt">Frecuencias, Sonido y Vibración · 432 Hz, Solfeggio</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 9</span><span class="cap-txt">Magia Ancestral y Kabbalah de la Luz</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 10</span><span class="cap-txt">Psicología del Despertar · Miedo, Duda y Paranoia</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 11</span><span class="cap-txt">Preparación Práctica y Autosustentabilidad</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 12</span><span class="cap-txt">Guía de Supervivencia para la Semana del Reset · Julio 2027</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 13</span><span class="cap-txt">La Resistencia y el Rol del Hombre Despierto</span><span class="cap-arrow">→</span></a>
+    </div>
+    <div id="caps-cristales" class="caps-lista reveal" style="display:none">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 1</span><span class="cap-txt">Introducción al Mundo de los Cristales · Energía y Vibración</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 2</span><span class="cap-txt">Turmalina Negra · Protección y Blindaje Energético</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 3</span><span class="cap-txt">Amatista · Despertar Espiritual y Tercer Ojo</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 4</span><span class="cap-txt">Labradorita · Magia, Intuición y Protección del Aura</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 5</span><span class="cap-txt">Cuarzo Transparente · Amplificación y Programación</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 6</span><span class="cap-txt">Obsidiana · Limpieza Profunda y Anclaje</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 7</span><span class="cap-txt">Cómo Activar, Limpiar y Programar tus Cristales</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 8</span><span class="cap-txt">Cristales en la Vida Diaria · Rituales y Combinaciones</span><span class="cap-arrow">→</span></a>
+    </div>
+    <div id="caps-pleroma" class="caps-lista reveal" style="display:none">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 1</span><span class="cap-txt">El Aliento Olvidado de la Fuente · Introducción</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 2</span><span class="cap-txt">El Secreto de Jesús · Oración Hesicasta y Respiración del Pleroma</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 3</span><span class="cap-txt">Pranayama Sagrado · Nadi Shodhana, Bhastrika, Kapalabhati</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 4</span><span class="cap-txt">Meditaciones del Silencio y la Presencia</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 5</span><span class="cap-txt">Respiraciones Chamánicas y el Despertar Natural del DMT</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 6</span><span class="cap-txt">Rutina Diaria Práctica · 15 Minutos que lo Cambian Todo</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 7</span><span class="cap-txt">Protección y Blindaje Energético a través del Aliento</span><span class="cap-arrow">→</span></a>
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="cap-item"><span class="cap-num">Cap 8</span><span class="cap-txt">Práctica Final · El Retorno al Pleroma</span><span class="cap-arrow">→</span></a>
+    </div>
+    <div class="text-center reveal" style="margin-top:28px">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:13px;padding:15px 36px;animation:none">✦ &nbsp; Acceder a todos los capítulos — $6.99 USD &nbsp; ✦</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CARRUSEL ══ -->
+<section class="sec" style="background:linear-gradient(180deg,var(--bg),rgba(200,149,42,.03),var(--bg))">
+  <div style="max-width:920px;margin:0 auto">
+    <p class="sec-label reveal" style="margin-bottom:12px">Mirá el interior</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:12px;font-size:clamp(20px,3.5vw,34px)">Las Páginas del Libro</h2>
+    <p class="sec-desc reveal" style="margin-bottom:32px">13 capítulos que expanden tu visión.</p>
+    <div class="carousel-wrap reveal">
+      <button class="carousel-btn carousel-btn-prev" id="prev-btn">&#8592;</button>
+      <div class="carousel-stage"><div class="carousel-track" id="carousel-track"></div></div>
+      <button class="carousel-btn carousel-btn-next" id="next-btn">&#8594;</button>
+    </div>
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </div>
+</section>
+
+
+<!-- ══ ORÁCULO DEL DÍA ══ -->
+<section class="sec" id="oraculo" style="background:linear-gradient(180deg,var(--bg),rgba(200,149,42,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:760px">
+    <p class="sec-label reveal" style="margin-bottom:12px;color:var(--dorado-c)">🔮 Inteligencia espiritual en tiempo real</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:12px">El Oráculo del Día</h2>
+    <p class="sec-desc reveal" style="margin-bottom:8px">Información real del cosmos hoy: fase lunar, energía del Kin del Tzolkin, movimientos cósmicos. Hacé tu pregunta o recibí la lectura general del día.</p>
+    <p class="sec-desc reveal" style="font-size:13px;color:rgba(242,236,224,.35);margin-bottom:30px">"Conoced la verdad, y la verdad os hará libres." — Juan 8:32</p>
+    <div class="oraculo-box reveal">
+      <span class="oraculo-simbolo">🔮</span>
+      <h3 class="t-grimorio" style="font-size:clamp(16px,2.5vw,22px);margin-bottom:10px">Consultá el Oráculo</h3>
+      <p style="font-family:'IM Fell English',serif;font-style:italic;font-size:15px;color:var(--crema-d);line-height:1.7;margin-bottom:20px;max-width:480px;margin-left:auto;margin-right:auto">Podés hacer una pregunta específica o dejarlo en blanco para recibir el mensaje que el cosmos tiene para vos hoy. Usa IA + búsqueda real en tiempo real.</p>
+      <textarea class="oraculo-input" id="oraculo-pregunta" placeholder="¿Cuál es tu pregunta? (opcional — dejá en blanco para lectura del día)"></textarea>
+      <button onclick="consultarOraculo()" id="oraculo-btn" class="btn-dorado" style="animation:none;font-size:14px;padding:16px 38px;border:none;cursor:pointer">🔮 &nbsp; Consultar el Oráculo &nbsp; 🔮</button>
+      <div class="oraculo-loading" id="oraculo-loading">
+        <p style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase;margin-bottom:14px">Consultando el cosmos en tiempo real...</p>
+        <div class="oraculo-dots"><span></span><span></span><span></span></div>
+      </div>
+      <div class="oraculo-respuesta" id="oraculo-respuesta">
+        <div class="oraculo-contexto" id="oraculo-contexto">✦ Lectura del Oráculo ✦</div>
+        <p class="oraculo-texto" id="oraculo-texto"></p>
+        <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--linea);text-align:center">
+          <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-verde" style="font-size:12px;padding:11px 26px">📖 &nbsp; Profundizar con los Libros → $6.99</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DONES DEL ALMA ══ -->
+<section class="sec dones-sec" id="dones">
+  <div class="sec-inner" style="max-width:760px">
+    <p class="sec-label reveal" style="margin-bottom:12px">🌟 Herramienta gratuita</p>
+    <h2 class="sec-titulo reveal t-verde" style="margin-bottom:14px;font-size:clamp(22px,4vw,40px)">Tus Dones del Alma</h2>
+    <p class="sec-desc reveal" style="margin-bottom:14px">"Antes de que te formara en el vientre, ya te conocía; antes de que nacieras, ya te había apartado." — Jeremías 1:5</p>
+    <p class="sec-desc reveal" style="margin-bottom:36px;font-size:clamp(13px,1.8vw,15px);color:rgba(242,236,224,.4)">Naciste con dones únicos. Tu fecha de nacimiento los revela.</p>
+
+    <div class="dones-hero reveal">
+      <!-- PASO 1: FECHA -->
+      <div id="dones-paso1">
+        <div style="font-size:48px;margin-bottom:16px">🌟</div>
+        <h3 class="t-grimorio" style="font-size:clamp(18px,3vw,26px);margin-bottom:12px">Descubrí tus Dones del Alma</h3>
+        <p style="font-family:'IM Fell English',serif;font-style:italic;font-size:15px;color:var(--crema-d);line-height:1.7;margin-bottom:28px;max-width:480px;margin-left:auto;margin-right:auto">Ingresá tu fecha de nacimiento y tu email. Calcularemos tu número de camino de vida y te revelaremos los dones espirituales que trajiste a este mundo.</p>
+        <div class="dones-form">
+          <div class="dones-input-wrap">
+            <label class="dones-label">Tu fecha de nacimiento</label>
+            <input type="date" class="dones-input" id="dones-fecha" max="2006-12-31">
+          </div>
+          <div class="dones-input-wrap">
+            <label class="dones-label">Tu email (para recibir tu lectura completa)</label>
+            <input type="email" class="dones-input" id="dones-email" placeholder="tu@email.com">
+          </div>
+          <button onclick="calcularDones()" class="btn-dorado" style="animation:none;font-size:14px;padding:16px 32px;width:100%;border:none;cursor:pointer">
+            🌟 &nbsp; Revelar mis Dones del Alma &nbsp; 🌟
+          </button>
+          <p style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:1.5px;color:rgba(242,236,224,.25);text-transform:uppercase">Tu información es privada. No compartimos tus datos.</p>
+        </div>
+      </div>
+
+      <!-- RESULTADO -->
+      <div class="dones-resultado" id="dones-resultado">
+        <div style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:var(--verde-s);text-transform:uppercase;margin-bottom:8px">✦ Tus Dones Revelados ✦</div>
+        <div id="dones-camino-titulo" style="font-family:'Cinzel Decorative',serif;font-size:clamp(16px,3vw,22px);margin-bottom:4px"></div>
+        <div id="dones-num-display" style="font-family:'Cinzel Decorative',serif;font-size:clamp(52px,10vw,80px);font-weight:900;line-height:1;margin-bottom:8px"></div>
+        <p id="dones-intro" style="font-family:'IM Fell English',serif;font-style:italic;font-size:15px;color:var(--crema-d);line-height:1.7;margin-bottom:24px;max-width:500px;margin-left:auto;margin-right:auto"></p>
+        <div id="dones-lista" style="text-align:left"></div>
+        <div style="background:rgba(45,92,45,.15);border:1px solid var(--linea);border-radius:12px;padding:16px;margin-top:20px">
+          <p style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:var(--verde-s);text-transform:uppercase;margin-bottom:6px">📧 Lectura completa enviada</p>
+          <p style="font-family:'IM Fell English',serif;font-style:italic;font-size:14px;color:var(--crema-d)">Revisá tu casilla de email. Te enviamos tu análisis completo de dones del alma.</p>
+        </div>
+        <div style="margin-top:20px">
+          <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:13px;padding:14px 30px;animation:none">📖 &nbsp; Profundizar con los Libros → $6.99 &nbsp;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BANDA JESÚS 2 ══ -->
+<div class="jesus-band">
+  <span class="jesus-ornament">✦</span>
+  <blockquote class="jesus-quote">"Conoced la verdad, y la verdad os hará libres."</blockquote>
+  <p class="jesus-source">— Juan 8:32</p>
+</div>
+
+<!-- ══ NAHUAL ══ -->
+<section class="sec nahual-sec" id="nahual">
+  <div class="sec-inner" style="max-width:720px">
+    <p class="sec-label reveal" style="margin-bottom:12px">🐆 Calendario Sagrado Maya</p>
+    <h2 class="sec-titulo reveal t-verde" style="margin-bottom:14px;font-size:clamp(22px,4vw,40px)">Tu Nahual</h2>
+    <p class="sec-desc reveal" style="margin-bottom:36px">El Tzolkin —el calendario de 260 días— registra el sello energético con el que llegaste. Cada persona nace bajo un signo sagrado. Descubrí el tuyo.</p>
+
+    <div class="nahual-calc reveal">
+      <div id="nahual-paso1">
+        <div style="font-size:52px;margin-bottom:16px">🌀</div>
+        <h3 class="t-grimorio" style="font-size:clamp(16px,2.5vw,22px);margin-bottom:16px">Calculá tu Sello Sagrado</h3>
+        <div class="dones-form" style="max-width:400px;margin:0 auto">
+          <div class="dones-input-wrap">
+            <label class="dones-label">Tu fecha de nacimiento</label>
+            <input type="date" class="dones-input" id="nahual-fecha" max="2006-12-31">
+          </div>
+          <button onclick="calcularNahual()" class="btn-verde" style="font-size:13px;padding:15px 32px;width:100%">🌀 &nbsp; Revelar mi Nahual &nbsp; 🌀</button>
+        </div>
+      </div>
+      <div class="nahual-resultado" id="nahual-resultado">
+        <div style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:var(--verde-s);text-transform:uppercase;margin-bottom:16px">✦ Tu Sello Sagrado del Tzolkin ✦</div>
+        <span class="nahual-animal" id="n-emoji"></span>
+        <div id="n-tono" class="nahual-tono"></div>
+        <div id="n-nombre" class="nahual-nombre t-verde"></div>
+        <p id="n-desc" class="nahual-cuerpo"></p>
+        <div id="n-dones" class="nahual-dones"></div>
+        <div style="background:rgba(45,92,45,.12);border:1px solid var(--linea);border-radius:12px;padding:16px;margin-bottom:20px">
+          <p style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:var(--dorado-c);text-transform:uppercase;margin-bottom:6px">🌿 Mensaje del Nahual</p>
+          <p id="n-mensaje" style="font-family:'IM Fell English',serif;font-style:italic;font-size:14px;color:var(--crema-d);line-height:1.7"></p>
+        </div>
+        <button onclick="resetNahual()" style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:rgba(242,236,224,.35);background:none;border:none;cursor:pointer;text-transform:uppercase;text-decoration:underline">Calcular otra fecha</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TIEMPO SAGRADO ══ -->
+<section class="sec tiempo-sec" id="tiempo">
+  <div class="sec-inner" style="max-width:680px">
+    <p class="sec-label reveal" style="margin-bottom:12px">🌍 Tiempo real de la Tierra</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:14px;font-size:clamp(22px,4vw,38px)">El Tiempo Sagrado de Hoy</h2>
+    <p class="sec-desc reveal" style="margin-bottom:36px">El Tzolkin marca el pulso sagrado del cosmos. Cada día tiene su propio sello, su propia energía, su propio mensaje. Este es el día que vivimos hoy.</p>
+
+    <div class="tiempo-box reveal">
+      <p class="kin-label">KIN DE HOY</p>
+      <div class="kin-num t-grimorio" id="t-kin-num">—</div>
+      <span class="kin-signo" id="t-kin-signo">🌀</span>
+      <div class="kin-nombre t-grimorio" id="t-kin-nombre">Cargando...</div>
+      <div class="kin-tono" id="t-kin-tono"></div>
+      <p class="kin-mensaje t-sagrado" id="t-kin-mensaje"></p>
+      <p class="kin-fecha" id="t-fecha"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CRISTALES ══ -->
+<section class="sec" id="cristales">
+  <div class="sec-inner" style="max-width:680px;text-align:center">
+    <p class="sec-label reveal" style="margin-bottom:12px">🔮 Descubrí tu cristal</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:14px;font-size:clamp(20px,3.5vw,36px)">La Máquina de los Cristales</h2>
+    <p class="sec-desc reveal" style="margin-bottom:30px">Tirá y dejá que el universo te muestre qué cristal necesitás hoy.</p>
+    <div class="slot-machine reveal">
+      <div class="slot-reels">
+        <div class="slot-reel"><div class="slot-inner" id="inner-1"><div class="slot-item">🖤</div></div></div>
+        <div class="slot-reel"><div class="slot-inner" id="inner-2"><div class="slot-item">💜</div></div></div>
+        <div class="slot-reel"><div class="slot-inner" id="inner-3"><div class="slot-item">🩵</div></div></div>
+      </div>
+      <button class="btn-verde" id="slot-btn-main" onclick="tirarSlot()" style="width:100%;font-size:14px;padding:16px">✦ &nbsp; TIRAR &nbsp; ✦</button>
+      <div class="slot-res" id="slot-res">
+        <p style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--verde-s);text-transform:uppercase;margin-bottom:10px">✦ Tu cristal del día ✦</p>
+        <div id="slot-cristal-ico" style="font-size:64px;margin-bottom:10px"></div>
+        <h3 id="slot-nombre" style="font-family:'Cinzel Decorative',serif;font-size:20px;color:var(--dorado-c);margin-bottom:4px"></h3>
+        <div id="slot-elemento" style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:var(--verde-s);margin-bottom:4px;text-transform:uppercase"></div>
+        <div id="slot-chakra" style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:1.5px;color:rgba(242,236,224,.45);margin-bottom:14px"></div>
+        <p id="slot-desc" style="font-family:'IM Fell English',serif;font-style:italic;font-size:14px;color:var(--crema-d);line-height:1.7;margin-bottom:12px"></p>
+        <div style="background:rgba(45,92,45,.12);border:1px solid var(--linea);border-radius:8px;padding:12px;margin-bottom:16px;text-align:left">
+          <span style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:1px;color:var(--verde-s)">✦ CÓMO USARLO:</span>
+          <span id="slot-uso-txt" style="font-family:'IM Fell English',serif;font-style:italic;font-size:13px;color:var(--crema-d)"></span>
+        </div>
+        <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:12px;padding:11px 26px;animation:none">💎 &nbsp; Ver Guía Completa de Cristales → $6.99</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ TEST CRISTAL MAESTRO ══ -->
+<section class="sec" id="test-cristal" style="background:linear-gradient(180deg,var(--bg),rgba(45,92,45,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:700px">
+    <p class="sec-label reveal" style="margin-bottom:12px">💎 Test espiritual gratuito</p>
+    <h2 class="sec-titulo reveal t-verde" style="margin-bottom:12px">¿Cuál es tu Cristal Maestro?</h2>
+    <p class="sec-desc reveal" style="margin-bottom:30px">5 preguntas. El universo te muestra el cristal que más necesitás trabajar ahora mismo.</p>
+    <div class="test-box reveal">
+      <div class="test-barra-w"><div class="test-barra" id="test-barra" style="width:0%"></div></div>
+      <div class="test-pregunta activa" data-p="1">
+        <div class="test-preg-t">1 de 5 — ¿Cómo te sentís energéticamente en este momento?</div>
+        <div class="test-opts">
+          <button class="test-op" onclick="testSel(this,'turmalina')">Caótico/a, disperso/a, necesito protección</button>
+          <button class="test-op" onclick="testSel(this,'cuarzo')">Sin energía, apagado/a, necesito amplificarme</button>
+          <button class="test-op" onclick="testSel(this,'amatista')">Ansioso/a, con pensamientos repetitivos o miedos</button>
+          <button class="test-op" onclick="testSel(this,'obsidiana')">Bloqueado/a, estancado/a, necesito limpiar</button>
+          <button class="test-op" onclick="testSel(this,'labradorita')">Necesito más intuición y magia en mi vida</button>
+        </div>
+        <div style="display:flex;justify-content:flex-end"><button onclick="testSig(2)" class="test-next-btn">Siguiente →</button></div>
+      </div>
+      <div class="test-pregunta" data-p="2">
+        <div class="test-preg-t">2 de 5 — ¿Qué área de tu vida querés trabajar ahora?</div>
+        <div class="test-opts">
+          <button class="test-op" onclick="testSel(this,'turmalina')">Protección energética y blindaje</button>
+          <button class="test-op" onclick="testSel(this,'amatista')">Despertar espiritual y tercer ojo</button>
+          <button class="test-op" onclick="testSel(this,'aventurina')">Amor, vínculos y abundancia</button>
+          <button class="test-op" onclick="testSel(this,'cuarzo')">Manifestación e intención consciente</button>
+          <button class="test-op" onclick="testSel(this,'labradorita')">Magia personal y transformación profunda</button>
+        </div>
+        <div style="display:flex;justify-content:flex-end"><button onclick="testSig(3)" class="test-next-btn">Siguiente →</button></div>
+      </div>
+      <div class="test-pregunta" data-p="3">
+        <div class="test-preg-t">3 de 5 — ¿Con qué elemento resonás más?</div>
+        <div class="test-opts">
+          <button class="test-op" onclick="testSel(this,'turmalina')">🌍 Tierra — estabilidad, raíces, practicidad</button>
+          <button class="test-op" onclick="testSel(this,'labradorita')">💧 Agua — emoción, intuición, flujo</button>
+          <button class="test-op" onclick="testSel(this,'obsidiana')">🔥 Fuego — pasión, purificación, transformación</button>
+          <button class="test-op" onclick="testSel(this,'amatista')">🌬️ Aire — mente, inspiración, claridad</button>
+          <button class="test-op" onclick="testSel(this,'cuarzo')">✨ Éter — misterio, presencia, conexión superior</button>
+        </div>
+        <div style="display:flex;justify-content:flex-end"><button onclick="testSig(4)" class="test-next-btn">Siguiente →</button></div>
+      </div>
+      <div class="test-pregunta" data-p="4">
+        <div class="test-preg-t">4 de 5 — ¿Qué chakra sentís que necesita más atención?</div>
+        <div class="test-opts">
+          <button class="test-op" onclick="testSel(this,'turmalina')">🔴 Chakra Raíz — seguridad, base, supervivencia</button>
+          <button class="test-op" onclick="testSel(this,'aventurina')">💚 Chakra Corazón — amor, apertura, compasión</button>
+          <button class="test-op" onclick="testSel(this,'cuarzo')">🟡 Plexo Solar — poder, voluntad, autoestima</button>
+          <button class="test-op" onclick="testSel(this,'labradorita')">🔵 Garganta — expresión, verdad, creatividad</button>
+          <button class="test-op" onclick="testSel(this,'amatista')">🟣 Tercer Ojo / Corona — intuición, conexión</button>
+        </div>
+        <div style="display:flex;justify-content:flex-end"><button onclick="testSig(5)" class="test-next-btn">Siguiente →</button></div>
+      </div>
+      <div class="test-pregunta" data-p="5">
+        <div class="test-preg-t">5 de 5 — ¿Cuándo te sentís más vivo/a?</div>
+        <div class="test-opts">
+          <button class="test-op" onclick="testSel(this,'turmalina')">En la naturaleza, descalzo/a en la tierra</button>
+          <button class="test-op" onclick="testSel(this,'amatista')">Meditando, en silencio, conectado/a</button>
+          <button class="test-op" onclick="testSel(this,'labradorita')">Creando, explorando, en lo desconocido</button>
+          <button class="test-op" onclick="testSel(this,'aventurina')">Ayudando a otros, compartiendo amor</button>
+          <button class="test-op" onclick="testSel(this,'cuarzo')">Investigando lo oculto y lo espiritual</button>
+        </div>
+        <div style="display:flex;justify-content:flex-end"><button onclick="testResultado()" class="test-next-btn" style="background:linear-gradient(135deg,var(--dorado),var(--dorado-c));color:#0f0800">Ver mi cristal ✦</button></div>
+      </div>
+      <div class="test-res-box hidden" id="test-res">
+        <div style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:var(--verde-s);text-transform:uppercase;margin-bottom:14px">✦ Tu Cristal Maestro ✦</div>
+        <div id="test-res-emoji" style="font-size:70px;margin-bottom:12px"></div>
+        <h3 id="test-res-nombre" class="t-grimorio" style="font-size:clamp(22px,4vw,32px);margin-bottom:6px"></h3>
+        <div id="test-res-elem" style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;color:var(--verde-s);text-transform:uppercase;margin-bottom:4px"></div>
+        <div id="test-res-chakra" style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:1.5px;color:rgba(242,236,224,.4);margin-bottom:18px"></div>
+        <p id="test-res-desc" style="font-family:'IM Fell English',serif;font-style:italic;font-size:16px;color:var(--crema-d);line-height:1.85;margin-bottom:16px"></p>
+        <div id="test-res-uso-wrap" style="background:rgba(45,92,45,.14);border:1px solid var(--linea);border-radius:10px;padding:13px 17px;margin-bottom:20px;text-align:left">
+          <span style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:1px;color:var(--verde-s)">✦ CÓMO TRABAJARLO: </span><span id="test-res-uso" style="font-family:'IM Fell English',serif;font-style:italic;font-size:14px;color:var(--crema-d)"></span>
+        </div>
+        <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:13px;padding:14px 30px;animation:none">💎 &nbsp; Ver Guía Completa de Cristales → $6.99</a>
+        <div style="margin-top:12px"><button onclick="resetTest()" style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:rgba(242,236,224,.3);background:none;border:none;cursor:pointer;text-transform:uppercase;text-decoration:underline">Hacer el test de nuevo</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ INSTAGRAM ══ -->
+<section class="sec" style="background:linear-gradient(180deg,var(--bg),rgba(131,58,180,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:680px">
+    <p class="sec-label reveal" style="margin-bottom:12px">Seguinos en Instagram</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:14px;font-size:clamp(20px,3.5vw,34px)">Contenido Sagrado Todos los Días</h2>
+    <p class="sec-desc reveal" style="margin-bottom:32px">Videos, revelaciones y una comunidad de personas despiertas. 25K ya nos acompañan.</p>
+    <div class="text-center reveal">
+      <a href="https://instagram.com/elfinalestacercaarg" target="_blank" class="btn-insta">
+        <span style="font-size:24px">📸</span><span>@elfinalestacercaarg &nbsp;— &nbsp;Seguir</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIOS ══ -->
+<section class="sec">
+  <div class="sec-inner">
+    <p class="sec-label reveal" style="margin-bottom:12px">Lo que dice la comunidad</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:36px;font-size:clamp(20px,3.5vw,34px)">Experiencias Reales</h2>
+    <div class="comments-grid">
+      <div class="comment-card reveal">
+        <div class="comment-head">
+          <div class="comment-avatar" style="background:linear-gradient(135deg,#2d5c2d,#4a8a4a)">M</div>
+          <div><div class="comment-user">Martina G.</div><div class="comment-sub">Buenos Aires</div></div>
+          <span class="comment-likes">💚 83</span>
+        </div>
+        <p class="comment-txt">"La guía de cristales me cambió. Ya tengo mi turmalina negra y siento la diferencia en mi campo energético."</p>
+      </div>
+      <div class="comment-card reveal">
+        <div class="comment-avatar" style="display:none"></div>
+        <div class="comment-head">
+          <div class="comment-avatar" style="background:linear-gradient(135deg,#f7971e,#ffd200)">R</div>
+          <div><div class="comment-user">Rodrigo M.</div><div class="comment-sub">Córdoba</div></div>
+          <span class="comment-likes">💚 119</span>
+        </div>
+        <p class="comment-txt">"El capítulo del Reset 2027 es lo más detallado que leí. Este libro me preparó para lo que viene."</p>
+      </div>
+      <div class="comment-card reveal">
+        <div class="comment-head">
+          <div class="comment-avatar" style="background:linear-gradient(135deg,#3a7a3a,#5a9e5a)">S</div>
+          <div><div class="comment-user">Sofía L.</div><div class="comment-sub">Rosario</div></div>
+          <span class="comment-likes">💚 62</span>
+        </div>
+        <p class="comment-txt">"Las respiraciones del Pleroma me cambiaron. Tres semanas con la rutina de 15 minutos y no vuelvo atrás."</p>
+      </div>
+      <div class="comment-card reveal">
+        <div class="comment-head">
+          <div class="comment-avatar" style="background:linear-gradient(135deg,#1a4a6a,#2a6a9a)">D</div>
+          <div><div class="comment-user">Diego P.</div><div class="comment-sub">Mendoza</div></div>
+          <span class="comment-likes">💚 47</span>
+        </div>
+        <p class="comment-txt">"Pensé que estaba loco pero todo lo que describe está pasando. Este libro me abrió los ojos."</p>
+      </div>
+    </div>
+    <div class="text-center reveal" style="margin-top:36px">
+      <a href="https://instagram.com/elfinalestacercaarg" target="_blank" class="btn-insta" style="font-size:12px;padding:13px 30px">
+        <span>📸</span><span>Ver más comentarios en Instagram →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PACK COMPLETO + BONUS ══ -->
+<section class="sec" style="background:linear-gradient(180deg,var(--bg),rgba(200,149,42,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:800px">
+    <p class="sec-label reveal" style="margin-bottom:12px">🌿 La Colección Completa</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:40px;font-size:clamp(20px,3.5vw,36px)">Todo lo que Incluye el Pack</h2>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="bonus-card reveal">
+        <div class="bonus-icon">🔥</div>
+        <div style="flex:1">
+          <div class="bonus-nombre">Cómo Protegerte de la Gran Cosecha</div>
+          <p class="bonus-desc">400 páginas. El Demiurgo, las élites, el Reset, kabbalah de la luz y protocolos de protección espiritual y física.</p>
+          <div style="display:flex;align-items:center;gap:12px"><span style="font-family:'Cinzel',serif;font-size:12px;color:rgba(242,236,224,.28);text-decoration:line-through">$14.99 USD</span><span class="bonus-tag">Incluido</span></div>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-icon">💎</div>
+        <div style="flex:1">
+          <div class="bonus-nombre">Guía Avanzada de Cristales</div>
+          <p class="bonus-desc">127 páginas. Turmalina Negra, Amatista, Labradorita. Cómo activarlas y usarlas para protección y elevación energética.</p>
+          <div style="display:flex;align-items:center;gap:12px"><span style="font-family:'Cinzel',serif;font-size:12px;color:rgba(242,236,224,.28);text-decoration:line-through">$14.99 USD</span><span class="bonus-tag">Incluido</span></div>
+        </div>
+      </div>
+      <div class="bonus-card gold reveal">
+        <div class="bonus-icon">🌬️</div>
+        <div style="flex:1">
+          <span class="bonus-regalo-tag">✦ Bonus Regalo</span>
+          <div class="bonus-nombre">El Aliento del Pleroma</div>
+          <p class="bonus-desc">Oración Hesicasta, Pranayama Sagrado, meditaciones chamánicas y el despertar natural del DMT endógeno. El secreto que Jesús practicaba.</p>
+          <span class="bonus-tag-gold">Regalo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabla reveal" style="max-width:580px;margin:28px auto 0">
+      <div class="tabla-row"><span>📖 La Gran Cosecha</span><span class="tabla-tachado">$14.99 USD</span></div>
+      <div class="tabla-row"><span>💎 Guía de Cristales</span><span class="tabla-tachado">$14.99 USD</span></div>
+      <div class="tabla-row"><span>🌬️ El Aliento del Pleroma</span><span class="tabla-gratis">GRATIS</span></div>
+      <div class="tabla-total-row">
+        <span class="tabla-total-label">✦ Precio hoy</span>
+        <span class="tabla-hoy-precio t-grimorio">$6.99 USD</span>
+      </div>
+      <p class="tabla-ahorro">🟢 Ahorrás $22.99 USD · Los 3 libros juntos</p>
+    </div>
+
+    <div class="text-center reveal" style="margin-top:36px">
+      <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:15px;padding:22px 52px">✦ &nbsp; Acceder Ahora — $6.99 USD &nbsp; ✦</a>
+      <span class="btn-seguro">🔒 Acceso inmediato · PDF descargable · Compra 100% segura en Hotmart</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CLUB ETERNO ══ -->
+<section class="sec" id="club" style="background:linear-gradient(180deg,var(--bg),rgba(200,149,42,.05),var(--bg))">
+  <div class="sec-inner" style="max-width:720px">
+    <p class="sec-label reveal" style="margin-bottom:12px;color:var(--dorado-c)">✦ Para los que quieren ir más lejos</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:8px">Club Eterno</h2>
+    <p class="sec-desc reveal" style="margin-bottom:28px">Todos los libros futuros. Sin pagar de nuevo. Por siempre.</p>
+    <div class="club-box reveal">
+      <div class="club-ribbon">EXCLUSIVO</div>
+      <div style="display:flex;align-items:flex-start;gap:16px;margin-bottom:20px">
+        <span style="font-size:48px;flex-shrink:0">📚</span>
+        <div>
+          <div style="font-family:'Cinzel Decorative',serif;font-size:clamp(15px,3vw,20px);color:var(--dorado-c);margin-bottom:7px">Biblioteca ilimitada de por vida</div>
+          <p style="font-family:'IM Fell English',serif;font-style:italic;font-size:16px;color:rgba(242,236,224,.8);line-height:1.7">Seguimos escribiendo. Cada nuevo libro —sobre el Reset, los cristales, la espiritualidad, los tiempos que vienen— llega a vos automáticamente. Un solo pago de <strong style="color:var(--dorado-c)">$10 USD</strong>, para siempre.</p>
+        </div>
+      </div>
+      <div class="club-feats">
+        <div class="club-feat"><span class="club-feat-ico">✦</span>Todos los libros futuros sin costo adicional</div>
+        <div class="club-feat"><span class="club-feat-ico">✦</span>Acceso prioritario antes del público general</div>
+        <div class="club-feat"><span class="club-feat-ico">✦</span>Versiones exclusivas con contenido extra</div>
+        <div class="club-feat"><span class="club-feat-ico">✦</span>Grupo VIP de WhatsApp con el autor</div>
+        <div class="club-feat"><span class="club-feat-ico">✦</span>Actualizaciones cuando cambien las señales</div>
+      </div>
+      <div style="background:rgba(200,149,42,.06);border:1px solid var(--linea-d);border-radius:10px;padding:16px;margin-bottom:20px;text-align:center">
+        <div style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;color:rgba(242,236,224,.28);text-decoration:line-through;margin-bottom:4px">Valor real: $25 USD</div>
+        <div class="t-grimorio" style="font-size:clamp(42px,9vw,58px);font-weight:900;line-height:1">$10 USD</div>
+        <div style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;color:rgba(242,236,224,.3);text-transform:uppercase;margin-top:4px">Pago único · Acceso de por vida</div>
+      </div>
+      <div class="text-center">
+        <a href="https://go.hotmart.com/J105844260D" target="_blank" class="btn-dorado" style="font-size:14px;padding:18px 42px;animation:none">✦ &nbsp; UNIRME AL CLUB ETERNO — $10 USD &nbsp; ✦</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CUESTIONARIO GRUPO GRATUITO ══ -->
+<section class="sec" id="wsp-form" style="background:linear-gradient(180deg,var(--bg),rgba(37,211,102,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:720px">
+    <p class="sec-label reveal" style="margin-bottom:12px;color:var(--verde-s)">💬 Comunidad gratuita</p>
+    <h2 class="sec-titulo reveal t-verde" style="margin-bottom:12px">Grupo de WhatsApp</h2>
+    <p class="sec-desc reveal" style="margin-bottom:8px">No es para todos. Queremos conocerte antes de darte acceso.</p>
+    <p class="sec-desc reveal" style="font-size:13px;color:rgba(242,236,224,.35);margin-bottom:28px">Completá el cuestionario, generá tu mensaje y envialo directo al grupo.</p>
+    <div class="wsp-form-box reveal">
+      <div class="wsp-bloque">
+        <label class="wsp-label">1. ¿Cómo llegaste a mi contenido?</label>
+        <textarea class="wsp-input" id="q1" placeholder="Contanos brevemente cómo nos encontraste..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">2. ¿Qué significa para vos "El Final Está Cerca" o la Gran Cosecha 2027?</label>
+        <textarea class="wsp-input" id="q2" placeholder="Tu comprensión y alineación con el mensaje..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">3. ¿Cuáles son tus principales creencias actuales sobre el mundo?</label>
+        <textarea class="wsp-input" id="q3" placeholder="Matrix, élites, espiritualidad, reset, cristales..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">4. ¿Qué es lo que más te está resonando últimamente?</label>
+        <textarea class="wsp-input" id="q4" placeholder="¿Qué tema te está impactando más ahora?"></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">5. ¿Por qué querés entrar a este grupo de WhatsApp?</label>
+        <textarea class="wsp-input" id="q5" placeholder="Sé lo más sincero posible..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">6. ¿Qué habilidades o conocimientos podés aportar?</label>
+        <textarea class="wsp-input" id="q6" placeholder="Meditación, cristales, investigación, apoyo emocional..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">7. ¿Qué nivel de compromiso tenés con tu propio despertar?</label>
+        <div class="wsp-opciones" id="q7">
+          <button class="wsp-opcion" onclick="wspSel(this,'q7')">⚫ Muy bajo</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'q7')">🔵 Bajo</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'q7')">🟡 Medio</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'q7')">🟠 Alto</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'q7')">🔴 Muy alto — es mi prioridad</button>
+        </div>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">8. ¿Qué esperás recibir del grupo?</label>
+        <textarea class="wsp-input" id="q8" placeholder="¿Qué buscás realmente en este espacio?"></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">9. ¿Estás dispuesto/a a mantener respeto, madurez y enfoque en el crecimiento?</label>
+        <div class="wsp-opciones" id="q9">
+          <button class="wsp-opcion" onclick="wspSel(this,'q9')">✅ Sí, con gusto</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'q9')">🤔 No estoy seguro/a</button>
+        </div>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label">10. ¿Hay algo más que quieras contarnos sobre vos o tu camino? <span style="opacity:.4">(Opcional)</span></label>
+        <textarea class="wsp-input" id="q10" placeholder="Cualquier cosa extra que quieras compartir..."></textarea>
+      </div>
+      <button onclick="generarWsp()" class="btn-verde" style="width:100%;font-size:14px;padding:17px;cursor:pointer;border:none">💬 &nbsp; GENERAR MI MENSAJE Y UNIRME →</button>
+      <div class="wsp-resultado" id="wsp-resultado">
+        <div class="wsp-txt-box">
+          <p style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--dorado-c);margin-bottom:10px;text-transform:uppercase">✦ Tu mensaje generado ✦</p>
+          <pre class="wsp-pre" id="wsp-texto"></pre>
+        </div>
+        <button onclick="copiarTexto('wsp-texto','btn-copiar-wsp')" id="btn-copiar-wsp" style="display:block;width:100%;padding:13px;background:rgba(200,149,42,.12);border:1px solid var(--dorado);color:var(--dorado-c);font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;cursor:pointer;border-radius:8px;margin-bottom:10px">📋 &nbsp; COPIAR MENSAJE</button>
+        <a href="https://chat.whatsapp.com/Dr9ewtYtOSJGLrjYszRhe6" target="_blank" class="btn-wsp">💬 &nbsp; ABRIR WHATSAPP Y PEGAR →</a>
+        <p style="font-family:'IM Fell English',serif;font-style:italic;font-size:12px;color:rgba(242,236,224,.3);text-align:center;margin-top:8px">Copiá el mensaje → abrí WhatsApp → pegá y enviá</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GRUPO VIP ══ -->
+<section class="sec" id="vip-form" style="background:linear-gradient(180deg,var(--bg),rgba(200,149,42,.04),var(--bg))">
+  <div class="sec-inner" style="max-width:720px">
+    <p class="sec-label reveal" style="margin-bottom:12px;color:var(--dorado-c)">👑 Acceso restringido</p>
+    <h2 class="sec-titulo reveal t-grimorio" style="margin-bottom:12px">Grupo VIP de Resistencia</h2>
+    <p class="sec-desc reveal" style="margin-bottom:8px">El círculo más profundo. Solo para personas con un compromiso real y sostenido con el despertar.</p>
+    <p class="sec-desc reveal" style="font-size:13px;color:rgba(242,236,224,.35);margin-bottom:28px">Acceso evaluado manualmente. Respondé con honestidad.</p>
+    <div class="wsp-form-box reveal" style="border-color:rgba(200,149,42,.2)">
+      <div class="wsp-bloque">
+        <label class="wsp-label" style="color:var(--dorado-c)">1. ¿Cuánto tiempo llevás en el camino del despertar espiritual?</label>
+        <div class="wsp-opciones" id="vq1">
+          <button class="wsp-opcion" onclick="wspSel(this,'vq1')">Menos de 6 meses</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'vq1')">Entre 6 meses y 2 años</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'vq1')">Más de 2 años</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'vq1')">Toda mi vida, siempre sentí algo diferente</button>
+        </div>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label" style="color:var(--dorado-c)">2. ¿Qué prácticas espirituales tenés actualmente?</label>
+        <textarea class="wsp-input" id="vq2" placeholder="Meditación, respiración, cristales, ayuno, oración, estudio..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label" style="color:var(--dorado-c)">3. ¿Qué conocimiento profundo podés aportar al grupo?</label>
+        <textarea class="wsp-input" id="vq3" placeholder="Tu área de investigación, experiencias, estudios..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label" style="color:var(--dorado-c)">4. ¿Qué es lo que más querés lograr en tu evolución espiritual este año?</label>
+        <textarea class="wsp-input" id="vq4" placeholder="Tu objetivo más profundo y honesto..."></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label" style="color:var(--dorado-c)">5. ¿Por qué el grupo VIP y no el grupo general?</label>
+        <textarea class="wsp-input" id="vq5" placeholder="¿Qué necesitás que el grupo general no te puede dar?"></textarea>
+      </div>
+      <div class="wsp-bloque">
+        <label class="wsp-label" style="color:var(--dorado-c)">6. ¿Comprendés que este grupo exige compromiso, respeto y participación activa?</label>
+        <div class="wsp-opciones" id="vq6">
+          <button class="wsp-opcion" onclick="wspSel(this,'vq6')">✅ Sí, lo entiendo completamente y lo acepto</button>
+          <button class="wsp-opcion" onclick="wspSel(this,'vq6')">🤔 Necesito saber más primero</button>
+        </div>
+      </div>
+      <button onclick="generarVip()" class="btn-dorado" style="width:100%;font-size:14px;padding:17px;animation:none;border:none;cursor:pointer">👑 &nbsp; SOLICITAR ACCESO VIP →</button>
+      <div class="wsp-resultado" id="vip-resultado">
+        <div class="wsp-txt-box" style="border-color:var(--linea-d)">
+          <p style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--dorado-c);margin-bottom:10px;text-transform:uppercase">✦ Tu solicitud VIP generada ✦</p>
+          <pre class="wsp-pre" id="vip-texto"></pre>
+        </div>
+        <button onclick="copiarTexto('vip-texto','btn-copiar-vip')" id="btn-copiar-vip" style="display:block;width:100%;padding:13px;background:rgba(200,149,42,.12);border:1px solid var(--dorado);color:var(--dorado-c);font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;cursor:pointer;border-radius:8px;margin-bottom:10px">📋 &nbsp; COPIAR SOLICITUD</button>
+        <a href="https://go.hotmart.com/J105844260D" target="_blank" class="btn-wsp" style="background:linear-gradient(135deg,var(--dorado),var(--dorado-c));color:#0f0800;box-shadow:0 8px 30px rgba(200,149,42,.4)">👑 &nbsp; ENVIAR MI SOLICITUD VIP →</a>
+        <p style="font-family:'IM Fell English',serif;font-style:italic;font-size:12px;color:rgba(242,236,224,.3);text-align:center;margin-top:8px">El acceso VIP es evaluado manualmente. Confirmación en 24-48hs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA FINAL ══ -->
+<section class="cta-final">
+  <h2 class="t-grimorio reveal" style="font-size:clamp(24px,5vw,52px);line-height:1.2;margin-bottom:18px">El conocimiento que buscás<br>siempre vivió en vos.</h2>
+  <p class="t-sagrado reveal" style="font-size:clamp(16px,2.5vw,20px);color:var(--crema-d);max-width:560px;margin:0 auto 48px;line-height:1.8">"El Reino de Dios no viene con señales observables... porque el Reino de Dios está dentro de vosotros." — Lucas 17:21</p>
+  <div class="reveal">
+    <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-dorado" style="font-size:16px;padding:22px 56px">✦ &nbsp; Comenzar mi Camino — $6.99 USD &nbsp; ✦</a>
+    <p class="btn-seguro">Los 3 libros · Acceso inmediato · PDF descargable</p>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <p style="font-family:'Cinzel Decorative',serif;font-size:12px;color:rgba(242,236,224,.4);margin-bottom:8px">El Final Está Cerca</p>
+  <p style="margin-bottom:8px">@elfinalestacercaarg · elfinalestacercaarg.shop</p>
+  <p><a href="https://instagram.com/elfinalestacercaarg" target="_blank">Instagram</a> &nbsp;·&nbsp; <a href="https://go.hotmart.com/R105843941L" target="_blank">Hotmart</a></p>
+  <p style="margin-top:14px;font-size:10px;opacity:.35">Los productos son libros digitales en formato PDF. Entrega inmediata tras la compra.</p>
+</footer>
+
+<!-- ══ FLOTANTE ══ -->
+<div class="flotante" id="flotante">
+  <a href="https://go.hotmart.com/R105843941L" target="_blank" class="btn-flotante">🌿 Pack X3 — $6.99</a>
+</div>
+
+<script>
+/* ══════════════════════════════
+   DATOS TZOLKIN
+══════════════════════════════ */
+const SIGNOS = [
+  { nombre:'Imix · Cocodrilo',   emoji:'🐊', dones:['Nutrición','Iniciación','Fuerza Primordial','Origen'],        desc:'Portás la energía del origen. Sos el iniciador, el que nutre y da vida. Tu campo energético es expansivo y tu presencia despierta a otros.',       mensaje:'Hoy el cosmos llama a nutrir y dar inicio. Es día de plantar semillas que crecerán más allá de lo visible.' },
+  { nombre:'Ik · Viento',        emoji:'🌬️', dones:['Comunicación Sagrada','Inspiración','Canal Divino','Aliento'], desc:'Sos el viento que lleva el mensaje sagrado. Tu palabra tiene poder de sanación. Fuiste enviado para transmitir verdades que otros aún no escuchan.', mensaje:'Hoy el Viento sopla verdades. Escuchá el silencio entre las palabras.' },
+  { nombre:'Akbal · Noche',      emoji:'🌙', dones:['Sabiduría del Inconsciente','Adivinación','Sueños','Misterio'],desc:'Vivís entre mundos. El sueño y la vigilia son tu hogar. Tu sabiduría viene de lo profundo y tu intuición rara vez falla.',                       mensaje:'Hoy la Noche revela lo que la luz oculta. Confía en lo que no se ve.' },
+  { nombre:'Kan · Semilla',      emoji:'🌱', dones:['Potencial Ilimitado','Abundancia','Florecimiento','Germinación'],desc:'Sos un campo de posibilidades puro. Tu mayor don es hacer que todo a tu alrededor florezca. Portás la semilla de nuevos comienzos.',           mensaje:'Hoy la Semilla pide ser plantada. ¿Qué estás dispuesto a cultivar?' },
+  { nombre:'Chikchan · Serpiente',emoji:'🐍', dones:['Kundalini','Sabiduría del Cuerpo','Instinto','Fuerza Vital'],  desc:'La serpiente que muda de piel. Tu cuerpo es sabio y tu instinto, infalible. Portás el fuego de la transformación y el despertar kundalini.',     mensaje:'Hoy la Serpiente invita a confiar en el instinto más profundo.' },
+  { nombre:'Kimi · Mundos',      emoji:'💀', dones:['Transformación','Trascendencia','Puente entre Mundos','Renacimiento'],desc:'Sos el puente. La muerte y el renacimiento son tu especialidad. Ayudás a otros a soltar lo viejo para abrazar lo nuevo.',                   mensaje:'Hoy el Puente entre Mundos se abre. Soltá lo que ya cumplió su ciclo.' },
+  { nombre:'Manik · Mano',       emoji:'🤲', dones:['Sanación','Logro','Habilidad','Cooperación'],                 desc:'Tus manos llevan poder de sanación. Podés ayudar, construir y curar. Tu mayor don es el servicio y la maestría en cualquier oficio que elijas.',   mensaje:'Hoy la Mano sana lo que toca. Ofrecé tu ayuda sin esperar retorno.' },
+  { nombre:'Lamat · Estrella',   emoji:'⭐', dones:['Armonía','Arte','Belleza','Luz Estelar'],                      desc:'Irradiás belleza y armonía. Sos un punto de luz que ilumina a los que te rodean. Tu arte —sea cual sea— toca el alma de las personas.',             mensaje:'Hoy la Estrella brilla para todos. Sé la luz que sos.' },
+  { nombre:'Muluk · Luna',       emoji:'🌊', dones:['Emoción','Purificación','Flujo','Intuición Lunar'],            desc:'Sos el agua que todo lo purifica. Tu capacidad de sentir es tu mayor don. Tus emociones son mensajes del Alma y tu intuición es profunda.',        mensaje:'Hoy la Luna mueve las mareas interiores. Fluí en vez de resistir.' },
+  { nombre:'Ok · Perro',         emoji:'🐕', dones:['Lealtad','Amor Incondicional','Guía del Corazón','Comunidad'], desc:'El amor es tu lenguaje. Tenés el don de crear comunidad y de mantener vínculos verdaderos. Tu corazón guía mejor que tu mente.',                  mensaje:'Hoy el Perro recuerda: el amor es la única ley verdadera.' },
+  { nombre:'Chuwen · Mono',      emoji:'🐒', dones:['Creatividad','Juego','Arte','Humor Sagrado'],                  desc:'Sos el artista del Tzolkin. Tu creatividad no tiene límites y tu capacidad de jugar lo resuelve todo. El arte es tu medicina y tu mensaje.',       mensaje:'Hoy el Mono invita a crear sin miedo al juicio. Jugá con la vida.' },
+  { nombre:'Eb · Humano',        emoji:'🛤️', dones:['Servicio','Camino del Alma','Abundancia','Destino'],           desc:'Caminar es tu naturaleza. Tenés el don del servicio y la capacidad de encontrar abundancia donde otros ven escasez. Tu camino ilumina el de otros.',  mensaje:'Hoy el Humano camina con propósito. Cada paso es sagrado.' },
+  { nombre:'Ben · Caminante',    emoji:'🗺️', dones:['Exploración','Nuevos Mundos','Liderazgo','Columna de Luz'],   desc:'Sos el explorador de lo desconocido. Tu misión es abrir puertas hacia nuevas posibilidades y liderar hacia territorios donde pocos se atreven.',    mensaje:'Hoy el Caminante cruza umbrales. Atrevete a ir donde aún no fuiste.' },
+  { nombre:'Ix · Mago',          emoji:'🐆', dones:['Magia','Integridad','Chamanismo','Poder del Jaguar'],          desc:'El Jaguar te acompaña. Tu poder está en la integridad y en la capacidad de manifestar lo invisible. Sos un chamán en cualquier contexto que habites.',mensaje:'Hoy el Mago recuerda: todo comienza en el plano invisible.' },
+  { nombre:'Men · Águila',       emoji:'🦅', dones:['Visión','Mente Superior','Claridad','Vuelo del Espíritu'],     desc:'Ves lo que otros no pueden ver. Tu visión es elevada y tu mente puede captar verdades que están más allá del alcance común.',                        mensaje:'Hoy el Águila vuela alto. Adoptá la perspectiva del alma.' },
+  { nombre:'Kib · Guerrero',     emoji:'🛡️', dones:['Consciencia','Inteligencia Espiritual','Maestría','Karma'],   desc:'Sos el guerrero que lucha desde la consciencia, no desde el miedo. Tu arma es la sabiduría y tu misión es disolver el karma colectivo.',          mensaje:'Hoy el Guerrero actúa con consciencia. La valentía nace de la fe.' },
+  { nombre:'Kaban · Tierra',     emoji:'🌍', dones:['Sincronicidad','Evolución','Conexión Terrestre','Movimiento'],  desc:'Vivís en sincronicidad constante. La Tierra te habla y vos la escuchás. Tenés el don de percibir los patrones ocultos de la realidad.',              mensaje:'Hoy la Tierra se mueve. Prestá atención a las sincronías.' },
+  { nombre:'Etznab · Espejo',    emoji:'🪞', dones:['Reflexión','Verdad Absoluta','Karma','Claridad'],              desc:'Sos el espejo del universo. Tenés el don de ver y mostrar la verdad sin filtros. Tu presencia ayuda a otros a verse con honestidad.',              mensaje:'Hoy el Espejo refleja. ¿Qué parte de vos estás listo para ver?' },
+  { nombre:'Kawak · Tormenta',   emoji:'⛈️', dones:['Purificación','Renovación','Catálisis','Energía Transformadora'],desc:'Sos la tormenta que limpia. Tu energía es intensa y transformadora. Donde vas, las cosas no pueden seguir igual.',                           mensaje:'Hoy la Tormenta purifica. Lo que cae ya no te servía.' },
+  { nombre:'Ajaw · Sol',         emoji:'☀️', dones:['Iluminación','Flor de la Vida','Fuego Solar','Maestría'],      desc:'Sos la flor del Tzolkin. El Sol es tu esencia. Irradiás iluminación y tu presencia despierta la llama divina en los demás.',                      mensaje:'Hoy el Sol brilla en su plenitud. Sé quien realmente sos.' }
+];
+
+const TONOS = ['','Unidad','Desafío','Servicio','Forma','Radiance','Equalización','Resonancia','Integridad','Pulsación','Manifestación','Liberación','Cooperación','Trascendencia'];
+
+/* ══ REFERENCIA: 21 dic 2012 = Kin 160 (4 Ajaw) ══ */
+const REF_DATE = new Date(2012, 11, 21); // Dec 21, 2012
+const REF_KIN  = 159; // 0-indexed (Kin 160)
+
+function getKin(date) {
+  const ms   = new Date(date.getFullYear(), date.getMonth(), date.getDate()) - REF_DATE;
+  const days = Math.round(ms / 864e5);
+  return ((REF_KIN + days) % 260 + 260) % 260; // 0-indexed
+}
+
+function getSigno(kin0) { return SIGNOS[kin0 % 20]; }
+function getTono(kin0)  { return (kin0 % 13) + 1; }
+
+/* ══════════════════════════════
+   TIEMPO SAGRADO HOY
+══════════════════════════════ */
+function mostrarTiempoHoy() {
+  const hoy  = new Date();
+  const kin0 = getKin(hoy);
+  const kin1 = kin0 + 1;
+  const signo = getSigno(kin0);
+  const tono  = getTono(kin0);
+
+  document.getElementById('t-kin-num').textContent = kin1;
+  document.getElementById('t-kin-signo').textContent = signo.emoji;
+  document.getElementById('t-kin-nombre').textContent = signo.nombre;
+  document.getElementById('t-kin-tono').textContent = 'Tono ' + tono + ' · ' + TONOS[tono];
+  document.getElementById('t-kin-mensaje').textContent = signo.mensaje;
+
+  const dias = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  const meses = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  document.getElementById('t-fecha').textContent =
+    dias[hoy.getDay()] + ' ' + hoy.getDate() + ' de ' + meses[hoy.getMonth()] + ' de ' + hoy.getFullYear();
+}
+mostrarTiempoHoy();
+
+/* ══════════════════════════════
+   DONES DEL ALMA
+══════════════════════════════ */
+const DONES_DATA = {
+  1:  { titulo:'Camino de Vida 1 · El Pionero',    intro:'Llegaste a liderar. Tu alma trajo el don de la creación desde cero, la voluntad inquebrantable y la chispa que enciende los nuevos comienzos.', dones:[{e:'⚡',n:'Liderazgo Divino',d:'Tenés la capacidad natural de abrir caminos donde nadie antes fue. Tu presencia inspira sin esfuerzo.'},{e:'🔥',n:'Creatividad Primordial',d:'Creás de la nada. Tus ideas son semillas que florecen en mundos nuevos.'},{e:'🦁',n:'Voluntad Indomable',d:'Cuando te comprometés con algo, nada puede detenerte. Es tu don más profundo.'},{e:'✨',n:'Iniciación',d:'Tenés el don de comenzar ciclos. Las personas a tu alrededor sienten el impulso de actuar cuando estás presente.'}] },
+  2:  { titulo:'Camino de Vida 2 · El Mediador',   intro:'Tu alma vino a tejer puentes. Sentís las emociones de otros como propias porque tu don es la empatía y el amor que une opuestos.', dones:[{e:'🕊️',n:'Empatía Profunda',d:'Sentís lo que otros no pueden expresar. Eso te convierte en un sanador nato.'},{e:'⚖️',n:'Mediación Sagrada',d:'Podés ver todos los lados de una situación. Tu justicia viene del corazón.'},{e:'🌙',n:'Intuición Lunar',d:'Tu intuición no falla. Escuchala más de lo que escuchás a la mente.'},{e:'💞',n:'Amor que Unifica',d:'Tu presencia suaviza los conflictos. Traés paz sin decir una palabra.'}] },
+  3:  { titulo:'Camino de Vida 3 · El Creador',    intro:'La expresión es tu camino. Tu alma trajo el don de comunicar lo invisible, de convertir en arte y palabra lo que otros solo sienten.', dones:[{e:'🎨',n:'Expresión Sagrada',d:'Tu arte —en cualquier forma— toca el alma de las personas. Crear es tu forma de orar.'},{e:'🌈',n:'Alegría Contagiosa',d:'Tu energía eleva el campo de quienes te rodean. La alegría es un don espiritual serio.'},{e:'💬',n:'Comunicación que Sana',d:'Tus palabras llegan donde otros no pueden. Hablar tu verdad es tu misión.'},{e:'🌺',n:'Belleza Interior',d:'Tenés el don de encontrar belleza en lo ordinario y mostrárselo al mundo.'}] },
+  4:  { titulo:'Camino de Vida 4 · El Constructor', intro:'Llegaste a construir lo eterno. Tu alma tiene el don de la disciplina, la estabilidad y la sabiduría práctica que convierte sueños en realidad.', dones:[{e:'🏛️',n:'Construcción Sagrada',d:'Podés crear estructuras —físicas o espirituales— que duran generaciones.'},{e:'🌿',n:'Estabilidad como Don',d:'Tu presencia ancla a otros. Cuando el caos reina, vos sos el centro.'},{e:'🧱',n:'Disciplina Espiritual',d:'Tu capacidad de comprometerte a largo plazo es extraordinaria y rara.'},{e:'🔑',n:'Sabiduría Práctica',d:'Sabés cómo hacer que las cosas funcionen. Eso es alquimia en el mundo material.'}] },
+  5:  { titulo:'Camino de Vida 5 · El Libre',       intro:'La libertad es tu esencia. Tu alma vino a explorar todos los rincones de la experiencia humana y a transmitir esa sabiduría al mundo.', dones:[{e:'🌬️',n:'Libertad del Espíritu',d:'No podés ser contenido. Tu misión requiere movimiento, cambio y expansión constante.'},{e:'🔄',n:'Adaptación Maestra',d:'Prosperás donde otros se pierden. El cambio es tu elemento natural.'},{e:'🌏',n:'Visión Multidimensional',d:'Podés ver la vida desde múltiples ángulos simultáneamente. Eso es un don raro.'},{e:'⚡',n:'Catálisis',d:'Tu sola presencia activa transformaciones en los que te rodean.'}] },
+  6:  { titulo:'Camino de Vida 6 · El Sanador',     intro:'El amor incondicional es tu camino. Tu alma llegó a sanar, nutrir y sostener. Sos el corazón del grupo.', dones:[{e:'💚',n:'Amor que Sana',d:'Tu amor no tiene condiciones. Eso es lo más poderoso y lo más raro en este mundo.'},{e:'🌸',n:'Belleza como Ministerio',d:'Creás belleza y armonía dondequiera que vayas. Es tu forma de servir.'},{e:'🏡',n:'Construcción de Hogar',d:'Tu don más profundo es crear espacios donde las personas se sientan seguras.'},{e:'🙏',n:'Servicio Sagrado',d:'Servir no te agota —cuando lo hacés desde el amor— te recarga.'}] },
+  7:  { titulo:'Camino de Vida 7 · El Místico',     intro:'La sabiduría es tu camino. Tu alma llegó a contemplar, investigar y revelar las verdades profundas que están detrás del velo de lo visible.', dones:[{e:'🔮',n:'Visión Mística',d:'Podés percibir lo que está más allá de los cinco sentidos. Es un don de nacimiento.'},{e:'📚',n:'Sabiduría Ancestral',d:'Tenés acceso a conocimientos que van más allá de esta vida. Confiá en esa sabiduría.'},{e:'🧘',n:'Contemplación Profunda',d:'Tu capacidad de ir hacia adentro es extraordinaria. El silencio es tu aliado.'},{e:'🌌',n:'Conexión con el Misterio',d:'Lo desconocido no te asusta. Es tu hogar. Allí donde otros se pierden, vos encontrás.'}] },
+  8:  { titulo:'Camino de Vida 8 · El Manifestador',intro:'La abundancia es tu derecho sagrado. Tu alma llegó a demostrar que el poder espiritual y el material no están separados.', dones:[{e:'💰',n:'Manifestación Consciente',d:'Tenés el don de convertir visiones en realidad material. Es una forma de magia.'},{e:'👑',n:'Autoridad Natural',d:'Las personas confían en vos de manera instintiva. Usá ese poder con consciencia.'},{e:'⚖️',n:'Justicia Kármica',d:'Tu vida a menudo revela las leyes del karma de manera muy directa. Aprendés rápido.'},{e:'🌟',n:'Liderazgo Espiritual',d:'Podés guiar organizaciones, comunidades y proyectos hacia su máximo potencial.'}] },
+  9:  { titulo:'Camino de Vida 9 · El Maestro',     intro:'La compasión universal es tu sello. Tu alma llegó con la sabiduría de muchas vidas y la misión de servir a la humanidad como un todo.', dones:[{e:'🌍',n:'Compasión Universal',d:'Tu corazón abraza a la humanidad entera. Eso es una responsabilidad y un honor.'},{e:'🔮',n:'Visión de Largo Plazo',d:'Podés ver el panorama completo cuando otros solo ven el detalle.'},{e:'🌊',n:'Fluidez del Maestro',d:'Sabés cuándo avanzar y cuándo soltar. Esa sabiduría viene de muchas vidas.'},{e:'✨',n:'Completitud',d:'Portás la energía de todo lo que fue. Tu sabiduría es un regalo para el mundo.'}] },
+  11: { titulo:'Camino de Vida 11 · El Iluminado',  intro:'Sos un número maestro. Tu alma llegó a canalizar luz directamente desde la Fuente. Sos un puente entre lo divino y lo humano.', dones:[{e:'⚡',n:'Canal Espiritual',d:'La luz pasa a través de vos. Tu intuición y tus visiones vienen de planos elevados.'},{e:'💫',n:'Inspiración Masiva',d:'Tu presencia y tus palabras encienden chispas en las almas de otros.'},{e:'🌙',n:'Sensibilidad Sagrada',d:'Sentís todo de manera amplificada. Es un don cuando aprendés a sostenerlo.'},{e:'🕊️',n:'Mensajero de la Paz',d:'Fuiste enviado para iluminar, no para guardar la luz. Compartila.'}] },
+  22: { titulo:'Camino de Vida 22 · El Arquitecto', intro:'El número maestro más poderoso. Tu alma llegó a construir para toda la humanidad. Tus sueños no son solo para vos.', dones:[{e:'🏛️',n:'Maestro Constructor',d:'Podés crear sistemas, estructuras e instituciones que cambien el mundo.'},{e:'🌍',n:'Servicio Global',d:'Tu misión trasciende lo personal. Estás aquí para servir a muchos.'},{e:'⚡',n:'Manifestación Masiva',d:'Lo que vos visualizás tiene el potencial de volverse realidad a gran escala.'},{e:'🔑',n:'Arquitecto del Cambio',d:'Fuiste enviado a cambiar la estructura de las cosas, no a adaptarte a ellas.'}] },
+  33: { titulo:'Camino de Vida 33 · El Sanador Maestro',intro:'El maestro de los maestros. Tu alma llegó con el amor crístico, la misma energía de sanación que Jesús encarnó.', dones:[{e:'💚',n:'Amor Crístico',d:'Tu capacidad de amar es la más elevada. Es la misma energía de Jesús: amor sin condiciones.'},{e:'🌟',n:'Enseñanza Sagrada',d:'Naciste para enseñar. Tu sabiduría sana mientras transmite.'},{e:'🙏',n:'Compasión Total',d:'Podés sostener el dolor de otros sin perder tu centro. Eso es extraordinario.'},{e:'☀️',n:'Fuego del Espíritu',d:'Sos un catalizador de despertar. Donde vas, la luz se enciende.'}] }
+};
+
+function calcularCamino(fecha) {
+  const d = new Date(fecha);
+  const dia = d.getDate(), mes = d.getMonth() + 1, anio = d.getFullYear();
+  const sumDigits = n => n.toString().split('').reduce((a,b) => a + parseInt(b), 0);
+  let suma = sumDigits(dia) + sumDigits(mes) + sumDigits(anio);
+  while (suma > 9 && suma !== 11 && suma !== 22 && suma !== 33) suma = sumDigits(suma);
+  return suma;
+}
+
+function calcularDones() {
+  const fecha = document.getElementById('dones-fecha').value;
+  const email = document.getElementById('dones-email').value;
+  if (!fecha) { alert('Ingresá tu fecha de nacimiento para continuar.'); return; }
+  if (!email || !email.includes('@')) { alert('Ingresá un email válido para recibir tu lectura completa.'); return; }
+
+  const camino = calcularCamino(fecha);
+  const datos  = DONES_DATA[camino] || DONES_DATA[9];
+
+  document.getElementById('dones-camino-titulo').textContent = datos.titulo;
+  document.getElementById('dones-num-display').className = 't-grimorio';
+  document.getElementById('dones-num-display').textContent = camino;
+  document.getElementById('dones-intro').textContent = datos.intro;
+
+  const lista = document.getElementById('dones-lista');
+  lista.innerHTML = '';
+  datos.dones.forEach(don => {
+    lista.innerHTML += `<div class="don-item">
+      <span class="don-emoji">${don.e}</span>
+      <div><div class="don-nombre">${don.n}</div><p class="don-desc">${don.d}</p></div>
+    </div>`;
+  });
+
+  document.getElementById('dones-paso1').style.display = 'none';
+  const res = document.getElementById('dones-resultado');
+  res.style.display = 'block';
+  res.scrollIntoView({ behavior:'smooth', block:'center' });
+
+  // Tracking
+  if(typeof fbq!=='undefined') fbq('track','Lead',{content_name:'Dones del Alma',value:0,currency:'USD'});
+  if(typeof gtag!=='undefined') gtag('event','generate_lead',{event_category:'lead_magnet'});
+
+  /* 
+    CONECTAR A TU PROVEEDOR DE EMAIL:
+    Reemplazá la URL por la de tu formulario de Mailchimp / ConvertKit / Brevo:
+    fetch('https://tu-endpoint.com/subscribe', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ email, fecha, camino })
+    });
+  */
+}
+
+/* ══════════════════════════════
+   NAHUAL CALCULATOR
+══════════════════════════════ */
+function calcularNahual() {
+  const fecha = document.getElementById('nahual-fecha').value;
+  if (!fecha) { alert('Ingresá tu fecha de nacimiento.'); return; }
+
+  const d    = new Date(fecha + 'T12:00:00');
+  const kin0 = getKin(d);
+  const signo = getSigno(kin0);
+  const tono  = getTono(kin0);
+
+  document.getElementById('n-emoji').textContent   = signo.emoji;
+  document.getElementById('n-nombre').textContent  = signo.nombre;
+  document.getElementById('n-tono').textContent    = 'Tono ' + tono + ' · ' + TONOS[tono] + ' · Kin ' + (kin0 + 1);
+  document.getElementById('n-desc').textContent    = signo.desc;
+  document.getElementById('n-mensaje').textContent = signo.mensaje;
+
+  const donesEl = document.getElementById('n-dones');
+  donesEl.innerHTML = '';
+  signo.dones.forEach(d => {
+    donesEl.innerHTML += `<span class="nahual-don-tag">✦ ${d}</span>`;
+  });
+
+  document.getElementById('nahual-paso1').style.display = 'none';
+  const res = document.getElementById('nahual-resultado');
+  res.style.display = 'block';
+  res.style.animation = 'none'; res.offsetHeight; res.style.animation = 'fadeUp .6s ease';
+}
+
+function resetNahual() {
+  document.getElementById('nahual-paso1').style.display = 'block';
+  document.getElementById('nahual-resultado').style.display = 'none';
+  document.getElementById('nahual-fecha').value = '';
+}
+
+/* ══════════════════════════════
+   SLOT CRISTALES
+══════════════════════════════ */
+const cristalesSlot = [
+  { emoji:'🖤', nombre:'Turmalina Negra', elemento:'Tierra · Protección', chakra:'🔴 Chakra Raíz', desc:'El escudo definitivo contra energías densas. Ancla tu campo al presente y crea un perímetro de luz a tu alrededor.', uso:' Colocala en tus puertas o dormitorio. Meditá sosteniéndola.' },
+  { emoji:'💜', nombre:'Amatista',        elemento:'Aire · Intuición',    chakra:'🟣 Tercer Ojo · Corona', desc:'Activa la glándula pineal y el tercer ojo. Tu aliada para meditar y recibir visiones del plano superior.', uso:' Colocala en tu frente al meditar. Potencia las respiraciones del Pleroma.' },
+  { emoji:'🩵', nombre:'Labradorita',     elemento:'Agua · Transformación',chakra:'🔵 Garganta · Tercer Ojo', desc:'Protege el aura y amplifica la magia personal. La piedra de la transformación profunda.', uso:' Llevala encima en momentos de incertidumbre. Potencia tu campo.' },
+  { emoji:'🤍', nombre:'Cuarzo Transparente',elemento:'Éter · Amplificación',chakra:'⚪ Todos los Chakras', desc:'El amplificador universal. Programa tus intenciones y potenciá cualquier otro cristal.', uso:' Programalo con una intención antes de dormir.' },
+  { emoji:'⚫', nombre:'Obsidiana',       elemento:'Fuego · Purificación', chakra:'🔴 Chakra Raíz', desc:'Limpieza profunda y anclaje. Saca todo lo que ya no sirve con fuerza y claridad implacable.', uso:' Usala en rituales de limpieza. Pedile que revele lo que necesitás soltar.' },
+  { emoji:'💚', nombre:'Aventurina Verde',elemento:'Tierra · Abundancia',  chakra:'💚 Chakra Corazón', desc:'La piedra de la prosperidad y el corazón abierto. Atrae oportunidades y limpia los bloqueos del amor.', uso:' Llevala en el bolsillo izquierdo. Activa la abundancia con gratitud.' },
+];
+let slotGirando = false;
+function tirarSlot() {
+  if (slotGirando) return;
+  slotGirando = true;
+  document.getElementById('slot-res').classList.remove('visible');
+  document.getElementById('slot-btn-main').textContent = '✦  Girando…  ✦';
+  const ganador = cristalesSlot[Math.floor(Math.random() * cristalesSlot.length)];
+  let done = 0;
+  [1,2,3].forEach((id, idx) => {
+    const inner = document.getElementById('inner-' + id);
+    const h = inner.parentElement.clientHeight || 100;
+    const items = [];
+    for (let i=0;i<12;i++) items.push(cristalesSlot[Math.floor(Math.random()*cristalesSlot.length)]);
+    items.push(ganador);
+    inner.innerHTML = '';
+    inner.style.transition = 'none'; inner.style.transform = 'translateY(0)';
+    items.forEach(it => {
+      const div = document.createElement('div');
+      div.className = 'slot-item'; div.textContent = it.emoji;
+      inner.appendChild(div);
+    });
+    const totalH = (items.length-1)*h;
+    setTimeout(() => {
+      inner.style.transition = `transform ${1.2+idx*.3}s cubic-bezier(.25,.46,.45,.94)`;
+      inner.style.transform = `translateY(-${totalH}px)`;
+      setTimeout(() => {
+        done++;
+        if (done===3) {
+          slotGirando = false;
+          document.getElementById('slot-cristal-ico').textContent = ganador.emoji;
+          document.getElementById('slot-nombre').textContent = ganador.nombre;
+          document.getElementById('slot-elemento').textContent = ganador.elemento;
+          document.getElementById('slot-chakra').textContent = ganador.chakra;
+          document.getElementById('slot-desc').textContent = ganador.desc;
+          document.getElementById('slot-uso-txt').textContent = ganador.uso;
+          document.getElementById('slot-res').classList.add('visible');
+          document.getElementById('slot-btn-main').textContent = '✦  Tirar otra vez  ✦';
+        }
+      }, (1.2+idx*.3)*1000+100);
+    }, idx*150);
+  });
+}
+
+/* ══════════════════════════════
+   CARRUSEL
+══════════════════════════════ */
+const SLIDES = [
+  {src:'https://i.imgur.com/5fhuvRn.jpeg',caption:'Portada · Cómo Protegerte de la Gran Cosecha'},
+  {src:'https://i.imgur.com/cGTFVFf.jpeg',caption:'Cap. 1 · La Verdadera Naturaleza de Este Mundo'},
+  {src:'https://i.imgur.com/JFmgI9o.jpeg',caption:'Cap. 2 · Las Civilizaciones que nos Borraron'},
+  {src:'https://i.imgur.com/kBcMEjY.jpeg',caption:'Cap. 3 · El Ciclo de 26.000 Años'},
+  {src:'https://i.imgur.com/bqbKcab.jpeg',caption:'Cap. 4 · Los Superhumanos que Recordaron'},
+  {src:'https://i.imgur.com/mIwZAQE.jpeg',caption:'Cap. 5 · La Transición a 5D'},
+  {src:'https://i.imgur.com/ay33vbk.jpeg',caption:'Cap. 6 · Simbología Oculta y Poder Real'},
+  {src:'https://i.imgur.com/xPwEb8Q.jpeg',caption:'Cap. 7 · Frecuencias, Sonido y Vibración'},
+  {src:'https://i.imgur.com/2gAil0M.jpeg',caption:'Cap. 8 · Magia Ancestral y Kabbalah de la Luz'},
+  {src:'https://i.imgur.com/x8VOZjt.jpeg',caption:'Cap. 9 · Psicología del Despertar'},
+  {src:'https://i.imgur.com/UJXguX3.jpeg',caption:'Cap. 10 · Manipulación Espiritual'},
+  {src:'https://i.imgur.com/YRmPPac.jpeg',caption:'Cap. 11 · Preparación Práctica'},
+  {src:'https://i.imgur.com/iUg2tOv.jpeg',caption:'Cap. 12 · Guía de Supervivencia'},
+  {src:'https://i.imgur.com/wQGT5Mn.jpeg',caption:'Cap. 13 · La Resistencia'}
+];
+(function(){
+  const track=document.getElementById('carousel-track');
+  const dots=document.getElementById('carousel-dots');
+  let cur=0; const tot=SLIDES.length;
+  SLIDES.forEach((s,i)=>{
+    const d=document.createElement('div'); d.className='carousel-slide';
+    d.innerHTML=`<img src="${s.src}" alt="${s.caption}" loading="${i===0?'eager':'lazy'}"><div class="carousel-caption">${s.caption}</div>`;
+    track.appendChild(d);
+    const dot=document.createElement('button'); dot.className='carousel-dot'+(i===0?' active':'');
+    dot.addEventListener('click',()=>goTo(i)); dots.appendChild(dot);
+  });
+  function goTo(n){ cur=(n+tot)%tot; track.style.transform=`translateX(-${cur*100}%)`; document.querySelectorAll('.carousel-dot').forEach((d,i)=>d.classList.toggle('active',i===cur)); }
+  document.getElementById('prev-btn').addEventListener('click',()=>goTo(cur-1));
+  document.getElementById('next-btn').addEventListener('click',()=>goTo(cur+1));
+  let sx=0; track.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+  track.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)goTo(cur+(dx<0?1:-1));});
+  setInterval(()=>goTo(cur+1),5000);
+})();
+
+/* ══════════════════════════════
+   CAPÍTULOS TABS
+══════════════════════════════ */
+function mostrarCaps(libro) {
+  ['cosecha','cristales','pleroma'].forEach(l=>{
+    document.getElementById('caps-'+l).style.display=l===libro?'block':'none';
+    document.getElementById('btn-'+l).classList.toggle('activo',l===libro);
+  });
+}
+
+/* ══════════════════════════════
+   REVEAL ON SCROLL
+══════════════════════════════ */
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});
+},{threshold:.07,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*.06+'s';obs.observe(el);});
+
+/* ══════════════════════════════
+   FLOTANTE
+══════════════════════════════ */
+window.addEventListener('scroll',()=>{
+  document.getElementById('flotante').classList.toggle('visible',window.scrollY>500);
+},{passive:true});
+
+/* ══════════════════════════════
+   TRACKING CLICKS
+══════════════════════════════ */
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('a[href*="hotmart.com"]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const isClub=this.href.includes('J105844260D');
+      const name=isClub?'Club Eterno':'Pack X3';
+      const val=isClub?10:6.99;
+      if(typeof fbq!=='undefined') fbq('track','InitiateCheckout',{content_name:name,value:val,currency:'USD'});
+      if(typeof gtag!=='undefined') gtag('event','begin_checkout',{currency:'USD',value:val});
+    });
+  });
+});
+
+/* ════════════ ORÁCULO CON IA + WEB SEARCH REAL ════════════ */
+async function consultarOraculo(){
+  const pregunta=document.getElementById('oraculo-pregunta').value.trim();
+  const btn=document.getElementById('oraculo-btn');
+  const loading=document.getElementById('oraculo-loading');
+  const respuesta=document.getElementById('oraculo-respuesta');
+  const textoEl=document.getElementById('oraculo-texto');
+  const contextoEl=document.getElementById('oraculo-contexto');
+
+  btn.style.display='none'; loading.style.display='block'; respuesta.style.display='none';
+
+  const luna=getFaseLunar();
+  const kinHoy=getKinHoy();
+  const hoy=new Date();
+  const dsem=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const fechaTxt=dsem[hoy.getDay()]+' '+hoy.getDate()+' de '+meses[hoy.getMonth()]+' de '+hoy.getFullYear();
+
+  const systemPrompt=`Sos el Oráculo Sagrado de "El Final Está Cerca". Dás lecturas espirituales profundas que integran la energía del Tzolkin, la fase lunar real y la sabiduría de Jesús (principalmente el Jesús gnóstico del Lucas 17:21 y Juan 8:32). Usá la herramienta de búsqueda para buscar los eventos cósmicos, astrológicos o energéticos más relevantes para HOY (${fechaTxt}) — fase lunar, tránsitos planetarios, resonancia Schumann si hay datos, o cualquier evento energético actual. Integrá esa información real en tu lectura. REGLAS: nunca generés miedo; orientá siempre al poder interior; respondé en español rioplatense (vos en vez de tú); máximo 300 palabras; citá a Jesús cuando sea natural; sé poético pero concreto.`;
+
+  const userMsg=`Hoy es ${fechaTxt}. Kin del Tzolkin: ${kinHoy.kin1} — ${kinHoy.signo.nombre}, Tono ${kinHoy.tono} (${TONOS[kinHoy.tono]}). Fase lunar calculada localmente: ${luna.nombre} — ${luna.desc}. ${pregunta?'La persona pregunta: "'+pregunta+'"':'Dame una lectura oracular general para este día, con información real del cosmos de hoy.'}`;
+
+  try{
+    const res=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        model:'claude-sonnet-4-20250514',
+        max_tokens:1000,
+        system:systemPrompt,
+        messages:[{role:'user',content:userMsg}],
+        tools:[{type:'web_search_20250305',name:'web_search'}]
+      })
+    });
+    const data=await res.json();
+    const fullText=data.content.filter(b=>b.type==='text').map(b=>b.text).join('\n').trim();
+    contextoEl.textContent=pregunta?'✦ El Oráculo responde ✦':'✦ Lectura del '+fechaTxt+' ✦';
+    textoEl.textContent=fullText||generarFallback(kinHoy,luna,pregunta);
+  }catch(e){
+    contextoEl.textContent='✦ Lectura del '+fechaTxt+' ✦';
+    textoEl.textContent=generarFallback(kinHoy,luna,pregunta);
+  }
+  loading.style.display='none'; respuesta.style.display='block';
+  if(typeof gtag!=='undefined') gtag('event','oracle_consulted',{event_category:'engagement'});
+}
+
+function generarFallback(kinHoy,luna,pregunta){
+  const frases=[
+    luna.nombre+' — '+luna.desc+'\n\nHoy el Tzolkin marca el Kin '+kinHoy.kin1+': '+kinHoy.signo.nombre+'. '+kinHoy.signo.mensaje+'\n\n"El Reino de Dios no viene con señales visibles... porque el Reino de Dios está dentro de vosotros." — Lucas 17:21\n\nLo que buscás afuera ya vive en vos. Hoy es día de escuchar hacia adentro.',
+    kinHoy.signo.emoji+' Sello del día: '+kinHoy.signo.nombre+' · Tono '+kinHoy.tono+' ('+TONOS[kinHoy.tono]+')\n\n'+kinHoy.signo.desc+'\n\n"El que cree en mí, las obras que yo hago él también las hará, y aún mayores hará." — Juan 14:12\n\nEse poder que Jesús describía no era solo suyo. Hoy es tuyo también.',
+    'Kin '+kinHoy.kin1+': '+kinHoy.signo.emoji+' '+kinHoy.signo.nombre+'\n\n'+luna.nombre+' — '+luna.desc+'\n\nTus dones de hoy: '+kinHoy.signo.dones.join(', ')+'.\n\n"Conoced la verdad, y la verdad os hará libres." — Juan 8:32\n\nLa libertad no está en ningún sistema. Está en el instante en que elegís honrar lo que sabés que es verdad.'
+  ];
+  if(pregunta) return 'Kin '+kinHoy.kin1+' ('+kinHoy.signo.nombre+') · '+luna.nombre+'\n\n'+kinHoy.signo.desc+'\n\n"Pedid y se os dará; buscad y hallaréis." — Mateo 7:7\n\nLa pregunta que hacés ya lleva la respuesta dentro. Confíen en la voz que ya saben cuál es.';
+  return frases[Math.floor(Date.now()/86400000)%frases.length];
+}
+
+/* FASE LUNAR CALCULADA LOCALMENTE (precisa) */
+function getFaseLunar(){
+  const luna_nueva_ref=new Date(2000,0,6,18,14,0);
+  const ciclo=29.53058867;
+  const dias=(new Date()-luna_nueva_ref)/(1000*60*60*24);
+  const fase=((dias%ciclo)+ciclo)%ciclo;
+  if(fase<1.85)return{nombre:'🌑 Luna Nueva',desc:'Inicio de ciclo. Sembrá intenciones.'};
+  if(fase<7.38)return{nombre:'🌒 Luna Creciente',desc:'La energía crece. Momento de acción.'};
+  if(fase<9.22)return{nombre:'🌓 Cuarto Creciente',desc:'Momento de decisión y consolidación.'};
+  if(fase<14.76)return{nombre:'🌔 Gibosa Creciente',desc:'La manifestación se acerca. Enfocate.'};
+  if(fase<16.61)return{nombre:'🌕 Luna Llena',desc:'Plenitud y revelación. Todo se amplifica.'};
+  if(fase<21.21)return{nombre:'🌖 Gibosa Menguante',desc:'Gratitud y cosecha de lo sembrado.'};
+  if(fase<23.03)return{nombre:'🌗 Cuarto Menguante',desc:'Soltá lo que ya no sirve.'};
+  return{nombre:'🌘 Luna Menguante',desc:'Introspección. Preparate para el nuevo ciclo.'};
+}
+
+/* TEST CRISTAL MAESTRO */
+const CRISTALES_TEST={
+  turmalina:{emoji:'🖤',nombre:'Turmalina Negra',elem:'Tierra · Protección',chakra:'🔴 Chakra Raíz',desc:'Tu campo energético necesita un escudo. La Turmalina es tu cristal porque te ancla, te protege y crea un perímetro sagrado. En los tiempos que corren, esto es prioridad.',uso:' Colocala en la entrada de tu hogar y dormitorio. Meditá sosteniéndola. Limpiala cada luna nueva.'},
+  amatista:{emoji:'💜',nombre:'Amatista',elem:'Aire · Intuición',chakra:'🟣 Tercer Ojo · Corona',desc:'Tu alma está lista para el siguiente nivel de apertura. La Amatista activa la glándula pineal, calma la mente ansiosa y abre canales con planos superiores. El cristal de Jesús en el Monte Tabor.',uso:' Colocala en tu frente al meditar. Combinala con las respiraciones del Pleroma. Guardala bajo tu almohada.'},
+  labradorita:{emoji:'🩵',nombre:'Labradorita',elem:'Agua · Magia',chakra:'🔵 Tercer Ojo · Garganta',desc:'Estás en transformación profunda. La Labradorita protege tu aura durante los cambios, amplifica tu magia personal y te conecta con el misterio que sos. La piedra de los chamanes.',uso:' Llevala encima cuando te sentís vulnerable. Mirá sus destellos y pedile que muestre lo que está oculto.'},
+  cuarzo:{emoji:'🤍',nombre:'Cuarzo Transparente',elem:'Éter · Amplificación',chakra:'⚪ Todos los Chakras',desc:'Sos un amplificador nato. El Cuarzo potencia cualquier intención que programes en él. Tu misión es clarificar y expandir.',uso:' Programalo con una intención clara en luna llena. Amplifica el efecto de cualquier otro cristal.'},
+  obsidiana:{emoji:'⚫',nombre:'Obsidiana',elem:'Fuego · Purificación',chakra:'🔴 Chakra Raíz',desc:'Es momento de limpieza profunda. La Obsidiana saca lo que ya no sirve con claridad implacable. Es un espejo del alma sin filtros.',uso:' Usala en rituales de limpieza. Escribí lo que querés soltar y quemá el papel sosteniéndola.'},
+  aventurina:{emoji:'💚',nombre:'Aventurina Verde',elem:'Tierra · Abundancia',chakra:'💚 Chakra Corazón',desc:'Tu corazón está listo para abrirse más. La Aventurina activa el chakra del corazón, atrae abundancia y recuerda que dar y recibir son el mismo flujo.',uso:' Llevala en el bolsillo izquierdo (lado del corazón). Meditá con ella visualizando gratitud.'}
+};
+let tScores={turmalina:0,amatista:0,labradorita:0,cuarzo:0,obsidiana:0,aventurina:0};
+let tQ=1;
+function testSel(btn,cristal){
+  btn.closest('.test-opts').querySelectorAll('.test-op').forEach(o=>o.classList.remove('sel'));
+  btn.classList.add('sel');
+  tScores[cristal]=(tScores[cristal]||0)+1;
+}
+function testSig(n){
+  document.querySelector('.test-pregunta[data-p="'+tQ+'"]').classList.remove('activa');
+  document.querySelector('.test-pregunta[data-p="'+n+'"]').classList.add('activa');
+  tQ=n;
+  document.getElementById('test-barra').style.width=((n-1)/5*100)+'%';
+}
+function testResultado(){
+  let max=0,ganador='cuarzo';
+  Object.entries(tScores).forEach(([k,v])=>{if(v>max){max=v;ganador=k;}});
+  const c=CRISTALES_TEST[ganador];
+  document.getElementById('test-barra').style.width='100%';
+  document.querySelector('.test-pregunta[data-p="'+tQ+'"]').classList.remove('activa');
+  document.getElementById('test-res-emoji').textContent=c.emoji;
+  document.getElementById('test-res-nombre').textContent=c.nombre;
+  document.getElementById('test-res-elem').textContent=c.elem;
+  document.getElementById('test-res-chakra').textContent=c.chakra;
+  document.getElementById('test-res-desc').textContent=c.desc;
+  document.getElementById('test-res-uso').textContent=c.uso;
+  document.getElementById('test-res').classList.remove('hidden');
+  document.getElementById('test-res').scrollIntoView({behavior:'smooth',block:'center'});
+  if(typeof gtag!=='undefined') gtag('event','crystal_test_done',{event_category:'engagement',event_label:ganador});
+}
+function resetTest(){
+  tScores={turmalina:0,amatista:0,labradorita:0,cuarzo:0,obsidiana:0,aventurina:0}; tQ=1;
+  document.querySelectorAll('.test-pregunta').forEach(p=>{p.classList.remove('activa');p.querySelectorAll('.test-op').forEach(o=>o.classList.remove('sel'));});
+  document.querySelector('.test-pregunta[data-p="1"]').classList.add('activa');
+  document.getElementById('test-res').classList.add('hidden');
+  document.getElementById('test-barra').style.width='0%';
+}
+
+/* WSP / VIP FORMS */
+const wSelects={};
+function wspSel(btn,grupo){
+  wSelects[grupo]=btn.textContent.trim();
+  document.querySelectorAll('#'+grupo+' .wsp-opcion').forEach(b=>b.classList.remove('wsel'));
+  btn.classList.add('wsel');
+}
+function getVal(id){const el=document.getElementById(id);if(!el)return'';if(el.tagName==='TEXTAREA')return el.value.trim();return wSelects[id]||'';}
+function generarWsp(){
+  const qs=[
+    ['1. ¿Cómo llegaste al contenido?',getVal('q1')],
+    ['2. ¿Qué significa la Gran Cosecha 2027?',getVal('q2')],
+    ['3. Creencias actuales sobre el mundo',getVal('q3')],
+    ['4. ¿Qué te resuena más últimamente?',getVal('q4')],
+    ['5. ¿Por qué querés entrar al grupo?',getVal('q5')],
+    ['6. ¿Qué habilidades podés aportar?',getVal('q6')],
+    ['7. Nivel de compromiso',getVal('q7')],
+    ['8. ¿Qué esperás recibir?',getVal('q8')],
+    ['9. ¿Comprometido con el respeto y crecimiento?',getVal('q9')],
+    ['10. Algo más',getVal('q10')]
+  ];
+  let msg='🌿 SOLICITUD DE ACCESO\nGRUPO EL FINAL ESTÁ CERCA\n'+'─'.repeat(26)+'\n\n';
+  qs.forEach(([p,r])=>{if(r)msg+='▸ '+p+'\n'+r+'\n\n';});
+  msg+='─'.repeat(26)+'\nEnviado desde elfinalestacercaarg.shop';
+  document.getElementById('wsp-texto').textContent=msg;
+  document.getElementById('wsp-resultado').style.display='block';
+  document.getElementById('wsp-resultado').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function generarVip(){
+  const qs=[
+    ['1. ¿Cuánto tiempo en el despertar?',getVal('vq1')],
+    ['2. Prácticas espirituales actuales',getVal('vq2')],
+    ['3. Conocimiento que podés aportar',getVal('vq3')],
+    ['4. Objetivo espiritual este año',getVal('vq4')],
+    ['5. ¿Por qué VIP y no el general?',getVal('vq5')],
+    ['6. ¿Aceptás el compromiso?',getVal('vq6')]
+  ];
+  let msg='👑 SOLICITUD DE ACCESO VIP\nGRUPO RESISTENCIA\n'+'─'.repeat(26)+'\n\n';
+  qs.forEach(([p,r])=>{if(r)msg+='▸ '+p+'\n'+r+'\n\n';});
+  msg+='─'.repeat(26)+'\nEnviado desde elfinalestacercaarg.shop';
+  document.getElementById('vip-texto').textContent=msg;
+  document.getElementById('vip-resultado').style.display='block';
+  document.getElementById('vip-resultado').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function copiarTexto(elId,btnId){
+  const txt=document.getElementById(elId).textContent;
+  const btn=document.getElementById(btnId);
+  navigator.clipboard.writeText(txt).then(()=>{btn.textContent='✅  ¡Copiado!';setTimeout(()=>btn.textContent='📋  COPIAR',2500);}).catch(()=>{const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);btn.textContent='✅  ¡Copiado!';setTimeout(()=>btn.textContent='📋  COPIAR',2500);});
+}
+
+</script>
+</body>
+</html>
